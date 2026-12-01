@@ -1,0 +1,2580 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>台南。微旅行</name>
+    <description><![CDATA[http://microtravel.weebly.com/<br><br>＊依照各種顏色的旗子找尋你要吃的、喝的、玩樂的地方！<br><br>綠旗：早午餐，輕食，飲料。<br>紅旗：下午茶，咖啡，甜食。<br>橘旗：各國料理，漢堡，餐廳。<br>藍旗：台南小吃，傳統美食。<br>紫旗：地標，古蹟，風景。<br>]]></description>
+    <Style id="icon-503-DB4436-normal">
+      <IconStyle>
+        <color>ff3644db</color>
+        <scale>1.1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+        <hotSpot x="16" xunits="pixels" y="32" yunits="insetPixels"/>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="icon-503-DB4436-highlight">
+      <IconStyle>
+        <color>ff3644db</color>
+        <scale>1.1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+        <hotSpot x="16" xunits="pixels" y="32" yunits="insetPixels"/>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1.1</scale>
+      </LabelStyle>
+    </Style>
+    <StyleMap id="icon-503-DB4436">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-503-DB4436-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-503-DB4436-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-503-DB4436-nodesc-normal">
+      <IconStyle>
+        <color>ff3644db</color>
+        <scale>1.1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+        <hotSpot x="16" xunits="pixels" y="32" yunits="insetPixels"/>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <Style id="icon-503-DB4436-nodesc-highlight">
+      <IconStyle>
+        <color>ff3644db</color>
+        <scale>1.1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+        <hotSpot x="16" xunits="pixels" y="32" yunits="insetPixels"/>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1.1</scale>
+      </LabelStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <StyleMap id="icon-503-DB4436-nodesc">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-503-DB4436-nodesc-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-503-DB4436-nodesc-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Folder>
+      <name>台南。微旅行</name>
+      <Placemark>
+        <name>Katsu yo cafe 咖自由</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v666s5GQrTJQtNO5D7D7b4OFXFloIn8FwhRBUE2vrN8AWxHh9MVdcrpLKZot8jyZT8gG0WSbXytQZ4DM48RltJ9E7zhWixDQdIv6xlRdKMGohR6hzvZuqjgBIykXQSYrFlJb9qnduvKscE" height="200" width="auto" /><br><br>]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v666s5GQrTJQtNO5D7D7b4OFXFloIn8FwhRBUE2vrN8AWxHh9MVdcrpLKZot8jyZT8gG0WSbXytQZ4DM48RltJ9E7zhWixDQdIv6xlRdKMGohR6hzvZuqjgBIykXQSYrFlJb9qnduvKscE</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.219089,22.986429,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>怪獸茶舖</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v6ZnqA04k5Q2WKD47CiKhBJGsiK65VOwkm1rvqELZ40ZelbHMqZiQaprSyOafYJ8hSiZoLqj6G3JJGn0EgyZlDHKqpjKQoKz2uv1RJCN3_j8LwUcIKZ1g3HmJtZCucjkqZplacHBXDULw" height="200" width="auto" /><br><br>]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v6ZnqA04k5Q2WKD47CiKhBJGsiK65VOwkm1rvqELZ40ZelbHMqZiQaprSyOafYJ8hSiZoLqj6G3JJGn0EgyZlDHKqpjKQoKz2uv1RJCN3_j8LwUcIKZ1g3HmJtZCucjkqZplacHBXDULw</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.196856,22.996691,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>my beverage賣飲料</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v7ahmqrUrsfjq_OUMIrs7iqRKf4Zn-a_kIQ_Zk9N-45SpliQ6CwvIISrehEFnyQhY_tq0wmUQhMprVypHD2-xbP_OSg_C4s9zkSqXgMc0f07iqWUgurrOEkPLroI-n6Izox1lXLg0MGLas" height="200" width="auto" /><br><br>]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v7ahmqrUrsfjq_OUMIrs7iqRKf4Zn-a_kIQ_Zk9N-45SpliQ6CwvIISrehEFnyQhY_tq0wmUQhMprVypHD2-xbP_OSg_C4s9zkSqXgMc0f07iqWUgurrOEkPLroI-n6Izox1lXLg0MGLas</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.201529,22.994316,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>鹿角枝咖啡</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v5N6kddrlcP45yN7ZrXGTWI95nbHQAK62H1CAWWyb_B-ymkqQie1fyrHe_UAI4r1aTJZEx18VlrGRnqMdRwNqp84S4eiHPF7PnGbUn-lNd64rVvyX6o6E_vB82OKbF5OYdUipPumIsJyd0" height="200" width="auto" /><br><br>]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v5N6kddrlcP45yN7ZrXGTWI95nbHQAK62H1CAWWyb_B-ymkqQie1fyrHe_UAI4r1aTJZEx18VlrGRnqMdRwNqp84S4eiHPF7PnGbUn-lNd64rVvyX6o6E_vB82OKbF5OYdUipPumIsJyd0</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.208462,22.98642,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>隨光呼吸</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v441WWnTqL-tjFVE7In1_gtR5HF5rOScqAcIUF6PWbZP_YnUw4ISB6hiMQPWXzC1R-EY4Q3fVMHSknKQbAEuOJQ89RwQ2QK3t6VSQa3GU754MH0RSuWpnaD3NTnn_Burj2Sv0rG4zFgk78" height="200" width="auto" /><br><br>]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v441WWnTqL-tjFVE7In1_gtR5HF5rOScqAcIUF6PWbZP_YnUw4ISB6hiMQPWXzC1R-EY4Q3fVMHSknKQbAEuOJQ89RwQ2QK3t6VSQa3GU754MH0RSuWpnaD3NTnn_Burj2Sv0rG4zFgk78</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.196806,22.995409,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>波哥台南誠品店</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v7kagKn5e0Ix7Z_DfldM5chrdB9iHwar81Q0-XDlr3KKr0TB7jgydPAm4q6JqsGCgm7Yt4UI-e01B-r_-fyvXhI0w735ovIJn3qCdXPv7jAOShUSpSObZV5XSOEzVPEWKFHJKQIfT4YNK8" height="200" width="auto" /><br><br>]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v7kagKn5e0Ix7Z_DfldM5chrdB9iHwar81Q0-XDlr3KKr0TB7jgydPAm4q6JqsGCgm7Yt4UI-e01B-r_-fyvXhI0w735ovIJn3qCdXPv7jAOShUSpSObZV5XSOEzVPEWKFHJKQIfT4YNK8</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.177844,22.987083,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Wire破屋</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v7m2qW4Bcj2Gk365aD1T1Fta3ZfjQu-fF3a1uhJpAr7pVWNGrsuqaavKnnzQqZmq8vXkGnSqpX8BUdpQiLX-kH5zyKKtX9DSLNuHyxZcUkjEQQd-ehM7XAz4QbQjU-DnzdXJnO-oirhgZs" height="200" width="auto" /><br><br>]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v7m2qW4Bcj2Gk365aD1T1Fta3ZfjQu-fF3a1uhJpAr7pVWNGrsuqaavKnnzQqZmq8vXkGnSqpX8BUdpQiLX-kH5zyKKtX9DSLNuHyxZcUkjEQQd-ehM7XAz4QbQjU-DnzdXJnO-oirhgZs</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.200976,22.99462,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>鵪鶉鹹派</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v5ZE-G98hjbIhYclp96W9-qzR0Qyn_k7o0fPv6GuNEmvBYX5VUX296ZhZqd_p3LJBIndfAfuH78sAUSxIW_wT0Td3dZ1JZnAfsrrKEPNsFpOGCPte59H3mvKQCSHS2TL6pr_dJgoIp8U40" height="200" width="auto" /><br><br>]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v5ZE-G98hjbIhYclp96W9-qzR0Qyn_k7o0fPv6GuNEmvBYX5VUX296ZhZqd_p3LJBIndfAfuH78sAUSxIW_wT0Td3dZ1JZnAfsrrKEPNsFpOGCPte59H3mvKQCSHS2TL6pr_dJgoIp8U40</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.208008,22.989096,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>多麼胖東興店</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v7YS3TUtWROYw0R1ka3RCFEZD1jPBdyit-7QYTXUqdoEREzyVlwRsmfjW3jjPpSW0yEyqbFPQMyuhNGpflBx6U-X1bIFQmtzyCFqNGQEZ4vDYaqlJlz7AdHenU3thVoY7OHNjrc" height="200" width="auto" /><br><br>食記。多麼胖Domo Pann - 飽足感全日早午餐 東興店 (http://microtravel.weebly.com/1/post/2013/08/domo-pann.html)]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v7YS3TUtWROYw0R1ka3RCFEZD1jPBdyit-7QYTXUqdoEREzyVlwRsmfjW3jjPpSW0yEyqbFPQMyuhNGpflBx6U-X1bIFQmtzyCFqNGQEZ4vDYaqlJlz7AdHenU3thVoY7OHNjrc</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.229239,22.993374,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>南島夢遊</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v6p-DCScOG_-njVf14dxU2EzlbSJ_solO07UrrPk8APTQRugNUInIYt_NF922I8mQ7PGqr-yfrSNSCwqZ4hUkVqgU5GUbnBa-GNF9j-qNb4-d4T__w2PJ2NqwnwdrXY8wVsFgTT" height="200" width="auto" /><br><br>]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v6p-DCScOG_-njVf14dxU2EzlbSJ_solO07UrrPk8APTQRugNUInIYt_NF922I8mQ7PGqr-yfrSNSCwqZ4hUkVqgU5GUbnBa-GNF9j-qNb4-d4T__w2PJ2NqwnwdrXY8wVsFgTT</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.230025,22.999064,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>卡加米亞咖啡</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v4zXzKmWPuSPeTZH8cur1WnEzmyA6iXg1dOYP92x2IfMmP3sDjBNnacb3jovzxO7QPhG0jrfAnq7_6Nq1AafcI_BQytnJJQBOT7n4UrIeVFBSX76cTdti1ikarvDpi-LtIxHrbx" height="200" width="auto" /><br><br>]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v4zXzKmWPuSPeTZH8cur1WnEzmyA6iXg1dOYP92x2IfMmP3sDjBNnacb3jovzxO7QPhG0jrfAnq7_6Nq1AafcI_BQytnJJQBOT7n4UrIeVFBSX76cTdti1ikarvDpi-LtIxHrbx</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.201309,22.999526,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>布朗趣Brunch</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v6cU7wx8SysKXcH_AKdXN6Tmm3DSpOQF8Jfe4s2eaXF_-kklo_oter9Zn-fB4pP-30UgTwA8riuUyOPdphVKUts7SLq_epE2JTDMOSOo8iS0Ds8LpbHXjwBWUC27yUbrc4QKXwS" height="200" width="auto" /><br><br>]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v6cU7wx8SysKXcH_AKdXN6Tmm3DSpOQF8Jfe4s2eaXF_-kklo_oter9Zn-fB4pP-30UgTwA8riuUyOPdphVKUts7SLq_epE2JTDMOSOo8iS0Ds8LpbHXjwBWUC27yUbrc4QKXwS</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.227446,22.997446,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>逗點咖啡</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v52i-8bnJ9--iCQh6SI-pv5pnIjUoLMjTMFNZHNtpgr_XByPDPhiKjbj0iPWFgl67vlQmQn3qqgWDnzwsGXsrUGCZ6ra9HZjGEsYvdg_Gk9pJHZo-MhB1B3CL-Glip9efZMCT_0" height="200" width="auto" /><br><br>]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v52i-8bnJ9--iCQh6SI-pv5pnIjUoLMjTMFNZHNtpgr_XByPDPhiKjbj0iPWFgl67vlQmQn3qqgWDnzwsGXsrUGCZ6ra9HZjGEsYvdg_Gk9pJHZo-MhB1B3CL-Glip9efZMCT_0</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.231884,22.998267,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Ivy Flower生活家</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v4JwnzHNcgjgGMGG8OtiYKZXNISS46TaUOvEYc0F9ngvV2M-FL7CV5iPKBJoalvcEYKf-VJ67jan9VKmyGgK8VbxYFwatzWe0JheT2EjGrZRfWnDgglh7QA1e4bjYrSFKNZZCs" height="200" width="auto" /><br><br>]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v4JwnzHNcgjgGMGG8OtiYKZXNISS46TaUOvEYc0F9ngvV2M-FL7CV5iPKBJoalvcEYKf-VJ67jan9VKmyGgK8VbxYFwatzWe0JheT2EjGrZRfWnDgglh7QA1e4bjYrSFKNZZCs</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.205938,22.987918,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>小巷裡的拾壹號</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v5PTVCvkhAfwbiUwXkMpijQZgmt3kI2xfNJN_lIk0gocD-0X3YKPf10ckcYo13tIzdYWB-2qaKEQ_rq0n_MHYyqud7fLjRRdxnOsElS6roGyaQfslZSJ_9aP88DiqRpdKqEpAk" height="200" width="auto" /><br><br>]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v5PTVCvkhAfwbiUwXkMpijQZgmt3kI2xfNJN_lIk0gocD-0X3YKPf10ckcYo13tIzdYWB-2qaKEQ_rq0n_MHYyqud7fLjRRdxnOsElS6roGyaQfslZSJ_9aP88DiqRpdKqEpAk</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.207637,22.993134,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Reinbo!</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v65pMgom6IZf8djKKpKRZZrW300MAmjUCkWjDXt5MKDTFpFe0vDdwimMmI9dS4poslIfemSbmzcrcaQROmnGbknAWQHJY8XLn_ft0UvdSlJcbNMl4DFkDx_1dy2y3eZjEr9mYC-" height="200" width="auto" /><br><br>]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v65pMgom6IZf8djKKpKRZZrW300MAmjUCkWjDXt5MKDTFpFe0vDdwimMmI9dS4poslIfemSbmzcrcaQROmnGbknAWQHJY8XLn_ft0UvdSlJcbNMl4DFkDx_1dy2y3eZjEr9mYC-</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.210672,22.988084,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>瑪莎羅芙</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v6XGP-9CM-r-yLE6SgLceHoqRGJEDWjJxEyrY0KA0QCaXmf1n_M_iY1j5n0fgcZx3Aywdry6WIYh2kzfVmdKuIiBzi0EpKNwpm-PLNVWrgCkTdG3pXXv1pP2ocCO31vpOUCztrj" height="200" width="auto" /><br><br>]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v6XGP-9CM-r-yLE6SgLceHoqRGJEDWjJxEyrY0KA0QCaXmf1n_M_iY1j5n0fgcZx3Aywdry6WIYh2kzfVmdKuIiBzi0EpKNwpm-PLNVWrgCkTdG3pXXv1pP2ocCO31vpOUCztrj</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.216947,22.996342,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>PIANO PIANO</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v43XRlJOp_ukblxknoUNq-Kvd5zHZSgnmmtSMz1IdPt76xmd8XLIxc9OLfIVPMFAIzrwLiHTvALZPuPeMIXBMJR_QfGtMJnnn-W6dvZj2nJOmg7SZJu-wFZ_6n8CaHCA6b10h8" height="200" width="auto" /><br><br>]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v43XRlJOp_ukblxknoUNq-Kvd5zHZSgnmmtSMz1IdPt76xmd8XLIxc9OLfIVPMFAIzrwLiHTvALZPuPeMIXBMJR_QfGtMJnnn-W6dvZj2nJOmg7SZJu-wFZ_6n8CaHCA6b10h8</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.198422,22.991203,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Doggie Doggie</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v5nYC3z-bMvLHaLXRZJgXQyaRjJzkgO57wh0Jxt7H48w1fICJLheO-vT2wXroVz-OPZg1i3jy9lDCB0_1E0770tM8nG1a7n6eLA1sw1qlda62DSvc2gJb2ifu4VnzRauk_Ix8Oi" height="200" width="auto" /><br><br>]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v5nYC3z-bMvLHaLXRZJgXQyaRjJzkgO57wh0Jxt7H48w1fICJLheO-vT2wXroVz-OPZg1i3jy9lDCB0_1E0770tM8nG1a7n6eLA1sw1qlda62DSvc2gJb2ifu4VnzRauk_Ix8Oi</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.22166,22.981627,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name><![CDATA[紙上城市玉子燒&黑咖啡專賣店]]></name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v4HudYZxCBcaRDHSkOwr17u8KXpL3DLFqRnPc7tT9Eyq9rx0yTE7Sh_2xcwiVs3xxJ0z4x4reZap6-jN0uI1tS9i8T_QUDpQrY66JFefB5Az1lHkelsH4PRrusUmEENZ3FGEMxR" height="200" width="auto" /><br><br>食記。紙上城市 - 小小空間中的美味玉子燒 @ 台南 (http://microtravel.weebly.com/1/post/2013/05/17.html)]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v4HudYZxCBcaRDHSkOwr17u8KXpL3DLFqRnPc7tT9Eyq9rx0yTE7Sh_2xcwiVs3xxJ0z4x4reZap6-jN0uI1tS9i8T_QUDpQrY66JFefB5Az1lHkelsH4PRrusUmEENZ3FGEMxR</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.214159,22.991393,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>137 Bookstore 咖啡館</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v6E2FiwUSa-Ct9EIjsFu9-KeKfX1Rm8IDgxqfCIVH-G7F5ISlIIswCE9t71TuMQvn821hkEHet2m4D_9hT-nGpXErBV7LQ6fti5FKS5XYR_zdTp4UmHQP9xtf6gvi9p8mBAZTU" height="200" width="auto" /><br><br>]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v6E2FiwUSa-Ct9EIjsFu9-KeKfX1Rm8IDgxqfCIVH-G7F5ISlIIswCE9t71TuMQvn821hkEHet2m4D_9hT-nGpXErBV7LQ6fti5FKS5XYR_zdTp4UmHQP9xtf6gvi9p8mBAZTU</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.235716,23.000657,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>KinksPub老房子</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v6WyCEN1KJ_p8AlusTolFChzgiBUQFQVAWVWz5JcHfzt_J7Irq0FqBsW2VhPnMDFN3K5Ob1XYWBhwW9K2UpwnI2w8vqR-WYDvvQW51EFh3o34MR83cyoLJAGlh7VNVpKke5KDPD" height="200" width="auto" /><br><br>]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v6WyCEN1KJ_p8AlusTolFChzgiBUQFQVAWVWz5JcHfzt_J7Irq0FqBsW2VhPnMDFN3K5Ob1XYWBhwW9K2UpwnI2w8vqR-WYDvvQW51EFh3o34MR83cyoLJAGlh7VNVpKke5KDPD</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.212137,22.990336,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>波哥長榮店</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v77nn2p0gVOJ5ZjFmYcm8nWFAh85F_000ZPYTKG54__THhrayKRcJeW_JHnoa5UvPbWrsS3ah7tLO3InjKgmrZV32qXN0vukRcV7bge7T6-cH_a9L-lcOWS3YpWLaPJu484Pzw" height="200" width="auto" /><br><br>]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v77nn2p0gVOJ5ZjFmYcm8nWFAh85F_000ZPYTKG54__THhrayKRcJeW_JHnoa5UvPbWrsS3ah7tLO3InjKgmrZV32qXN0vukRcV7bge7T6-cH_a9L-lcOWS3YpWLaPJu484Pzw</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.220495,22.990188,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>水工坊早餐咖啡屋</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v5lc_37mc7W_UgYy1wR-BV8k9I18IIGCnwoBm3uUPG21ihu28CB9fipyo3tnp3h5PtXW1FS7EksONYd3XUcb-_rYAOEFSAsi4OXyart2grPb6ydwIyKWBrjuBqV_Q" height="200" width="auto" /><br><br>]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v5lc_37mc7W_UgYy1wR-BV8k9I18IIGCnwoBm3uUPG21ihu28CB9fipyo3tnp3h5PtXW1FS7EksONYd3XUcb-_rYAOEFSAsi4OXyart2grPb6ydwIyKWBrjuBqV_Q</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.227963,22.992834,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>パン貓吐司堡專賣店</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v7j67w5X7EQd2G5BOzEsrf_PwYkDwCnFokH6q3ljh8VpCxf9mYTF3RFcrFZnoQ6TvPaZ7rfWjCypUHJjTX0Krlp_h8S87i045TnJyAhToD1zeoMTesOTzLGu1Ww8-wGoQ" height="200" width="auto" /><br><br>食記。貓吐司堡 - 充滿貓咪的吐司咖啡專賣店 @ 台南 (http://microtravel.weebly.com/1/post/2013/06/18.html)]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v7j67w5X7EQd2G5BOzEsrf_PwYkDwCnFokH6q3ljh8VpCxf9mYTF3RFcrFZnoQ6TvPaZ7rfWjCypUHJjTX0Krlp_h8S87i045TnJyAhToD1zeoMTesOTzLGu1Ww8-wGoQ</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.22122,22.99502,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>多麼胖小東店</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v7-A_VG9WdpD7jmB6GW4ttERPbJPiWyuUJ0rcCFazAj543cBNq-azBmlxFKRI5p5hN-R5ITy4FEAjRrMLsb63rkdlZyMJWXyFRX80vi4XiR8zE7pkph3SK3FF6wEXf_YQ" height="200" width="auto" /><br><br>食記。多麼胖Domo Pann - 飽足感全日早午餐 小東 (http://microtravel.weebly.com/1/post/2013/08/domo-pann.html)店]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v7-A_VG9WdpD7jmB6GW4ttERPbJPiWyuUJ0rcCFazAj543cBNq-azBmlxFKRI5p5hN-R5ITy4FEAjRrMLsb63rkdlZyMJWXyFRX80vi4XiR8zE7pkph3SK3FF6wEXf_YQ</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.237151,22.998771,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>藍晒圖</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v4ECqCdTe0zAfD4jsay8zY6ydOykRGSgcBUuCDsPC11C9YKmTlm9_IHq4ZXOMhq0iZC4V_qDk5fCcVorVFmiOK_mnmLAkeLAtkcpE5ApyTgKs0DAixuyIRh8aCj-EssHfseeU_rn7rDKA" height="200" width="auto" /><br><br>遊記|食記|回憶。藍晒圖 - 海安路藝術街的起頭 @台南 (http://microtravel.weebly.com/1/post/2013/08/25.html)]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v4ECqCdTe0zAfD4jsay8zY6ydOykRGSgcBUuCDsPC11C9YKmTlm9_IHq4ZXOMhq0iZC4V_qDk5fCcVorVFmiOK_mnmLAkeLAtkcpE5ApyTgKs0DAixuyIRh8aCj-EssHfseeU_rn7rDKA</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.197226,22.996363,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>茀立姆‧FILM早午餐</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v6WTjUIV9nP28lI7AwXBM9yv2nEaBLwnEMC87UZWkGUFnJ6BEdmevzTFEgEGQzGCQf3fah4QbMWlCNbwP4yFk99Wia14D9n12yA2_GOrx6QTSfTWAJHjsfxewf_wr1hV7vwutPntRvjuQ" height="200" width="auto" /><br><br>食記。FILM茀立姆 - 老屋中的有機健康早午餐 @ 台南 (http://microtravel.weebly.com/1/post/2013/09/film.html)]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v6WTjUIV9nP28lI7AwXBM9yv2nEaBLwnEMC87UZWkGUFnJ6BEdmevzTFEgEGQzGCQf3fah4QbMWlCNbwP4yFk99Wia14D9n12yA2_GOrx6QTSfTWAJHjsfxewf_wr1hV7vwutPntRvjuQ</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.205042,22.994955,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>一方日朝食</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v4J6agHeFSDfpWWA4v1lSff9mNO5Z3SqCBztAuMUm1YNVQL_b738DIzSxlJVzN7eV1nJqSQG7n6ziKMeK1smnwuELs0se8-8ct7iF3ddz5wYYKzt2LbJSIPlMqTHPGrRIX_75gnUw87" height="200" width="auto" /><br><br>食記。一方日朝食×喫茶  - 日式早午餐 品茶好所在 @ 台南 (http://microtravel.weebly.com/1/post/2014/02/onekada.html)]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v4J6agHeFSDfpWWA4v1lSff9mNO5Z3SqCBztAuMUm1YNVQL_b738DIzSxlJVzN7eV1nJqSQG7n6ziKMeK1smnwuELs0se8-8ct7iF3ddz5wYYKzt2LbJSIPlMqTHPGrRIX_75gnUw87</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.221346,23.003141,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>貳號茶食 CAPE CAFE. 2</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v52txxBkWhJ45CiKx5_8z27clXB-iOzeW-GA3n6iyK7HNymiSg7ohIVMCuJEUUSDKIieiuK-6iT-Gsyu2EEcrad1l69aUuX3QTm7GZU6UUQb2Hkae-Rapnpr3FkseN3QmjF8NrrT4-f" height="200" width="auto" /><br><br>食記。貳號食茶 CAPE CAFE. 2 日式早午餐 @ 台南 (http://microtravel.weebly.com/blog/cape-cafe-2)]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v52txxBkWhJ45CiKx5_8z27clXB-iOzeW-GA3n6iyK7HNymiSg7ohIVMCuJEUUSDKIieiuK-6iT-Gsyu2EEcrad1l69aUuX3QTm7GZU6UUQb2Hkae-Rapnpr3FkseN3QmjF8NrrT4-f</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.225256,22.9823618,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>甘單咖啡館</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v4g4D2nWkyUkSMosUgSvyGddwRhB7ml0CK6oNb55Z89r5f-8UwAO0NCxy_IJJgPaKvZ8GVttt03iX6yg0l1Wa0R-ijxNPLLQd7dkAgWj5-LEzUVRDsCUpEPbqWxT8xBdYx9qMzj" height="200" width="auto" /><br><br>]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v4g4D2nWkyUkSMosUgSvyGddwRhB7ml0CK6oNb55Z89r5f-8UwAO0NCxy_IJJgPaKvZ8GVttt03iX6yg0l1Wa0R-ijxNPLLQd7dkAgWj5-LEzUVRDsCUpEPbqWxT8xBdYx9qMzj</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.20693,22.994098,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>窄門咖啡</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v6UD5vfXPW4tHxcg2zLUzQbXaXH-JYoekj9KgggPN7ja3yCi8ZkPRitkzaSogMRmjifZtgv3OhxJi3W02xK6HgYCLIgccqWcIKQ4emdwXIyHzgOtN9hlEGoXsvgJxq_OXIWsyc" height="200" width="auto" /><br><br>]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v6UD5vfXPW4tHxcg2zLUzQbXaXH-JYoekj9KgggPN7ja3yCi8ZkPRitkzaSogMRmjifZtgv3OhxJi3W02xK6HgYCLIgccqWcIKQ4emdwXIyHzgOtN9hlEGoXsvgJxq_OXIWsyc</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.204834,22.989725,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>IORI TEA HOUSE</name>
+        <styleUrl>#icon-503-DB4436-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            120.197327,22.994307,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>統一星巴克永康門市</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v6DAlTuyE7Qt2B5835X5IxzTAUPMz6QUnyKxtYYKV_um34wRoaQfZ0I01TGOSeFIF_qW6qVLXSLrlMz0oGhvntqnfgS23lGhMm5WrZOaiAQTvyM3bHcAPMCN-yPwGwuOalHUUj0" height="200" width="auto" /><br><br>]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v6DAlTuyE7Qt2B5835X5IxzTAUPMz6QUnyKxtYYKV_um34wRoaQfZ0I01TGOSeFIF_qW6qVLXSLrlMz0oGhvntqnfgS23lGhMm5WrZOaiAQTvyM3bHcAPMCN-yPwGwuOalHUUj0</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.235223,23.003672,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>台南-CHADOR</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v5MjtRt06LOuFPhNsYVLPj-bQ_M3R-z6E_iYGEPjvxPJaehQVLIfgl0QM6vxqGBNa1o3k5fgDhc4tQuEgQDgMwRfovBxNYjg9iK8H79-_M7fXEMCMA6bLd_cwIN0vYhGU_ZXhFA" height="200" width="auto" /><br><br>]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v5MjtRt06LOuFPhNsYVLPj-bQ_M3R-z6E_iYGEPjvxPJaehQVLIfgl0QM6vxqGBNa1o3k5fgDhc4tQuEgQDgMwRfovBxNYjg9iK8H79-_M7fXEMCMA6bLd_cwIN0vYhGU_ZXhFA</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.217971,22.994459,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>冰礦</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v54dotf54vXqPlkMRHYlKhNpnYanltWCDYFfrspii7qWy6GBlXJ7LoBRdpCWrU8MDbp3MY7rRMbPzkqfNvwfqNOmX8OnZJU7H375psdl9pLtopy_zc-tYYJpNyZ9qOFlmuGjxHp" height="200" width="auto" /><br><br>]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v54dotf54vXqPlkMRHYlKhNpnYanltWCDYFfrspii7qWy6GBlXJ7LoBRdpCWrU8MDbp3MY7rRMbPzkqfNvwfqNOmX8OnZJU7H375psdl9pLtopy_zc-tYYJpNyZ9qOFlmuGjxHp</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.228316,22.993281,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>YANA人拿咖啡吧</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v5TV7FVifD1azsBwBJBf2fokNwdz7GABy0nMUSLBFDY7WOE69ioxC7QBr1uRjF-OoDJCdzdYzBc-oYt3K6NZ8i6ZNpOP29A2V7WdpK9rCiMvdxyp6suoroA1JM6bgoBk7WMZekT" height="200" width="auto" /><br><br>食記。人拿咖啡吧 - 來份港式下午茶！ (http://microtravel.weebly.com/1/post/2013/02/4.html)]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v5TV7FVifD1azsBwBJBf2fokNwdz7GABy0nMUSLBFDY7WOE69ioxC7QBr1uRjF-OoDJCdzdYzBc-oYt3K6NZ8i6ZNpOP29A2V7WdpK9rCiMvdxyp6suoroA1JM6bgoBk7WMZekT</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.201406,22.986467,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Le nudge 一朵雲 咖啡甜點事務所</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v5lVYRTDSTNuQfyQib9YyPXI6XP_OkH4gIZa1U115VxQmCceol2cn1JD-mhhX9M85n3pXrjLGD54Zh-bzpTZ--tyncloLTzs5ar1-oLFjiZvOQlGXYXZyrROVLdILB9jFvbu-3s" height="200" width="auto" /><br><br>]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v5lVYRTDSTNuQfyQib9YyPXI6XP_OkH4gIZa1U115VxQmCceol2cn1JD-mhhX9M85n3pXrjLGD54Zh-bzpTZ--tyncloLTzs5ar1-oLFjiZvOQlGXYXZyrROVLdILB9jFvbu-3s</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.222439,22.982696,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>YUMYUM</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v7_XXXKy1vR8zTpM77ltPHcVMiMlyVyfV_F9q7rY5VwmdTbmvZbVYrsdISptpZSoY8JSCChpESqqjU7ljFWmY3bEnr45lDIlDJXXu2fX8rGrpgu7-TX1Iv3ykyVZwatL05hHt8" height="200" width="auto" /><br><br>]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v7_XXXKy1vR8zTpM77ltPHcVMiMlyVyfV_F9q7rY5VwmdTbmvZbVYrsdISptpZSoY8JSCChpESqqjU7ljFWmY3bEnr45lDIlDJXXu2fX8rGrpgu7-TX1Iv3ykyVZwatL05hHt8</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.228195,22.992932,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name><![CDATA[L'avenue Cafe 拉芙尼咖啡]]></name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v4a4pBBnvKjoQZah3XC25yDUnlBZSM7vnV1t5uhR8t4SySJ2niWU_deMzlxV_PwNifHjUaSiM7G4TMo0NtybKfU234d9sX79iYblUGIkp_uUAAJX5C1DtE0QSSvx6gKVVW32Whm" height="200" width="auto" /><br><br>食記。拉芙尼咖啡L'avenue Cafe - 豐盛早午餐下午茶 @ 台南 (http://microtravel.weebly.com/1/post/2013/08/lavenue-cafe.html)]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v4a4pBBnvKjoQZah3XC25yDUnlBZSM7vnV1t5uhR8t4SySJ2niWU_deMzlxV_PwNifHjUaSiM7G4TMo0NtybKfU234d9sX79iYblUGIkp_uUAAJX5C1DtE0QSSvx6gKVVW32Whm</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.224982,22.982078,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>蜷尾家甘味處</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v5ZgqGWZkuQmz7xVKaxgAB0VdajQ8MuDL-z_Xy-SqlaiyjPVQv6BM3iP71rGUJx_KGRaL_MeS8KZJyD9tG2wK--iO6C7Y07LsdQT41L_nxkUWB2tW0Lww_mJpuSbapljDM" height="200" width="auto" /><br><br>食記。那些年，我吃過的蜷尾家霜淇淋口味 (http://microtravel.weebly.com/1/post/2013/07/22.html)]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v5ZgqGWZkuQmz7xVKaxgAB0VdajQ8MuDL-z_Xy-SqlaiyjPVQv6BM3iP71rGUJx_KGRaL_MeS8KZJyD9tG2wK--iO6C7Y07LsdQT41L_nxkUWB2tW0Lww_mJpuSbapljDM</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.197255,22.994345,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>小南蕨Le Petit Baron</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v7Myeb0D_mmea9QIQqQPUYKQftom0V5teza1EveWrpKZCrQkpauNN1bIY5xWF6FQOMXmOGq_J1vz9brjTFRTRa928-3ejMfdA_tntFHX0rXyRXwFbKZjJ1-Nete3PrBSFjXU20" height="200" width="auto" /><br><br>]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v7Myeb0D_mmea9QIQqQPUYKQftom0V5teza1EveWrpKZCrQkpauNN1bIY5xWF6FQOMXmOGq_J1vz9brjTFRTRa928-3ejMfdA_tntFHX0rXyRXwFbKZjJ1-Nete3PrBSFjXU20</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.201715,22.985966,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>小說咖啡聚場</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v58tM7v9gNfMoEaJYa0hjJ3LPzQb1GvQLbXpujEcgLAFiZ2F-VPAFSkD76A45-av7W8HOJPkMQWWtHZy87zEmzGT9gGvZu_zwFAEnOceE-J2iMlUX6DQWrKef_Z" height="200" width="auto" /><br><br>食記。小說咖啡聚場 - 鬧區中的寧靜咖啡館 (http://microtravel.weebly.com/1/post/2013/04/10.html)]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v58tM7v9gNfMoEaJYa0hjJ3LPzQb1GvQLbXpujEcgLAFiZ2F-VPAFSkD76A45-av7W8HOJPkMQWWtHZy87zEmzGT9gGvZu_zwFAEnOceE-J2iMlUX6DQWrKef_Z</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.204804,22.98952,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Café IsShoNi 一緒二咖啡</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v5pWemrLxyB-46AgAX9J4TMRCK4WB6etXvXizjAS1ZrLubwoJZf2OVU5zR0Q-OG478N6VTvG5NKF5z0mGAUrecOrSsTdhLSacwsYKi6TTKmOd_RPA8dckTF2yYYqQHf" height="200" width="auto" /><br><br>食記。Café IsShoNi 一緒二。悠閒下午茶老房子民宿 ＠ 台南 (http://microtravel.weebly.com/1/post/2013/06/isshoni.html)]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v5pWemrLxyB-46AgAX9J4TMRCK4WB6etXvXizjAS1ZrLubwoJZf2OVU5zR0Q-OG478N6VTvG5NKF5z0mGAUrecOrSsTdhLSacwsYKi6TTKmOd_RPA8dckTF2yYYqQHf</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.195575,22.995919,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Kadoya喫茶店</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v486agCkp5smIcs6WuoN6qacgtf-ynFlK2iYA271xlTPeBa-QhL85rjiD728msVDexjs35UbSfXXDpCyk-cMhskzhBum8c9Mt-0hJ0facjFiwkreztGTDag8f3jV4xRAGQ_pKKcqp8yGw" height="200" width="auto" /><br><br>食記。Kadoya喫茶店-日式洋菓子下午茶 @ 台南 (http://microtravel.weebly.com/1/post/2013/08/kadoya.html)]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v486agCkp5smIcs6WuoN6qacgtf-ynFlK2iYA271xlTPeBa-QhL85rjiD728msVDexjs35UbSfXXDpCyk-cMhskzhBum8c9Mt-0hJ0facjFiwkreztGTDag8f3jV4xRAGQ_pKKcqp8yGw</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.216015,22.985859,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>舒芙里法式烘培坊</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v7jKDwfDH9uzJhyBx3IV9sfRW2yNRz-KRIJV2AAPTweu-5Z-dbn48ImidyYgU8SgwdIMzMHScBEDPo-J19u0XjWHshdW-8iMf4-WcGrwWAO83-edG6UPPudo_aYEynIVhT_W1hJ0YOfWw" height="200" width="auto" /><br><br>食記。舒芙里法式烘焙坊 - 入口即化細雪蛋糕+布丁 @ 台南 (http://microtravel.weebly.com/1/post/2013/09/26.html)]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v7jKDwfDH9uzJhyBx3IV9sfRW2yNRz-KRIJV2AAPTweu-5Z-dbn48ImidyYgU8SgwdIMzMHScBEDPo-J19u0XjWHshdW-8iMf4-WcGrwWAO83-edG6UPPudo_aYEynIVhT_W1hJ0YOfWw</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.226224,22.993551,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>elate cafe 義式冰淇淋</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v5XiQ4x3IJHoJHuw2l4eFRVG4aedMBxRSXnTXiQIZqFaJjqZ8zSaNMcfoxC0aNQRS2dI3RvRahb_gwPjuKqgjMjzUGmD9_CzyjgjaXEwYBClcpeioUntnMZn2actPaEdjwu3mL2XCGjoA" height="200" width="auto" /><br><br>Elate Cafe 依蕾特咖啡 - 安平河畔旁的甜點冰淇淋下午茶 試吃@ 台南 (http://microtravel.weebly.com/1/post/2013/10/elate-cafe.html)]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v5XiQ4x3IJHoJHuw2l4eFRVG4aedMBxRSXnTXiQIZqFaJjqZ8zSaNMcfoxC0aNQRS2dI3RvRahb_gwPjuKqgjMjzUGmD9_CzyjgjaXEwYBClcpeioUntnMZn2actPaEdjwu3mL2XCGjoA</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.174076,22.998077,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>露露麗麗</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v7GNytsdqhnn7-BkKBasqIETby60ReRfKeTM1XsxAv__o3kalyyX67cPPBW13GOJkPV4itZm7ZxLT9PNS-Iq-6F5yMmiCdGOf1P2Ko85axV7yQ-ID-PLTWyJPm1mrv8H-R3g8ZO5Hthrg" height="200" width="auto" /><br><br>食記。De Canelé 露露麗麗 - 夢幻法式甜點下午茶沙龍@ 台南 (http://microtravel.weebly.com/1/post/2013/11/de-canele.html)]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v7GNytsdqhnn7-BkKBasqIETby60ReRfKeTM1XsxAv__o3kalyyX67cPPBW13GOJkPV4itZm7ZxLT9PNS-Iq-6F5yMmiCdGOf1P2Ko85axV7yQ-ID-PLTWyJPm1mrv8H-R3g8ZO5Hthrg</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.209721,22.982509,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>日日咖啡</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v72jjxMbMD_FoAf9wBUHKqBiVc7t53-rA-ODJx-76W4_7PyIXCszJlaAePjR06SosZ9D6ubtbkhjEM7votPbEtCQPtkiIfq6w__qhrt1d-jZo4U7osnnVHmSYouSgVwouCNOMjjJmo" height="200" width="auto" /><br><br>食記。日日咖啡 - 鬧中取靜的日系咖啡食堂 @ 台南 (http://microtravel.weebly.com/1/post/2013/11/daydaycoffee.html)]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v72jjxMbMD_FoAf9wBUHKqBiVc7t53-rA-ODJx-76W4_7PyIXCszJlaAePjR06SosZ9D6ubtbkhjEM7votPbEtCQPtkiIfq6w__qhrt1d-jZo4U7osnnVHmSYouSgVwouCNOMjjJmo</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.234184,22.99965,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>FUN Tower 日式可麗餅</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v4RilYWI4hyY4X2n-idzGD7ZeiJ1rUNSUXOKPol7j2DPxphLtt6i1bSjAeKZJygIKYV3bLR0u-blf6JBSFNqowCocI3soT9A5gStBglovithCJTM80KmVRQfeMw9vzPu-vs7U6Rpd3P_g" height="200" width="auto" /><br><br>食記。FUN Tower - 美味服務兼具日式可麗餅專賣店 @ 台南 (http://microtravel.weebly.com/1/post/2013/12/fun-tower.html)]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v4RilYWI4hyY4X2n-idzGD7ZeiJ1rUNSUXOKPol7j2DPxphLtt6i1bSjAeKZJygIKYV3bLR0u-blf6JBSFNqowCocI3soT9A5gStBglovithCJTM80KmVRQfeMw9vzPu-vs7U6Rpd3P_g</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.220194,22.990075,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>鹿柴咖啡</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v7p3Nobg2Gwr8Fbbf5cQslbNdkf5y-j7l3sTDY3WDEa5Uy7hPNzHGTkxx2EsOfIPT8ovG4MXSeEZM2rBi8y_Su4B7a_qEpgW3H9S5NRs8JMRkLYQtFsYC44tlcEwo1K1R7MdgPHbORBjQ" height="200" width="auto" /><br><br>食記。鹿柴咖啡 - 與長頸鹿共度寧靜午後 @ 台南 (http://microtravel.weebly.com/1/post/2014/01/luchai-cafe.html)]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v7p3Nobg2Gwr8Fbbf5cQslbNdkf5y-j7l3sTDY3WDEa5Uy7hPNzHGTkxx2EsOfIPT8ovG4MXSeEZM2rBi8y_Su4B7a_qEpgW3H9S5NRs8JMRkLYQtFsYC44tlcEwo1K1R7MdgPHbORBjQ</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.205403,22.985797,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>正興咖啡館</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v63Krj0OrCNBPq0bv4qeOiDDRVXPE3-7tiej-NszjLQms5fMZdsAJY_5o0lrNMRQIuMeeQqlbNFd8Kq5nPc6IOgDiDGmNZR84RXVFlodIRCG-VEOvF3dCmrDHA6qWubPXn5axFvvvJuew" height="200" width="auto" /><br><br>食記。正興咖啡館 - 熱鬧商圈中的老屋民宿咖啡 (http://microtravel.weebly.com/blog/zxcafe)]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v63Krj0OrCNBPq0bv4qeOiDDRVXPE3-7tiej-NszjLQms5fMZdsAJY_5o0lrNMRQIuMeeQqlbNFd8Kq5nPc6IOgDiDGmNZR84RXVFlodIRCG-VEOvF3dCmrDHA6qWubPXn5axFvvvJuew</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.197362,22.99423,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>黑工號 嫩仙草</name>
+        <styleUrl>#icon-503-DB4436-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            120.21468,22.993807,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>是吉咖啡</name>
+        <styleUrl>#icon-503-DB4436-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            120.209139,23.003922,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>chilli美式餐廳</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v7dk8wlMQIC2uM93XtRtVhFyimnEnqXHNxQP01g217frB3kUcGfha81V7N-HpOIuJIEH-RDIXwYox2F7dH0XKos5025Onhbv6PoHguXLFVEaQVz5K_uvT53wgm7DyaUAXJcj3U" height="200" width="auto" /><br><br>]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v7dk8wlMQIC2uM93XtRtVhFyimnEnqXHNxQP01g217frB3kUcGfha81V7N-HpOIuJIEH-RDIXwYox2F7dH0XKos5025Onhbv6PoHguXLFVEaQVz5K_uvT53wgm7DyaUAXJcj3U</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.220932,22.994976,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Ayers rock cafe</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v4qPUpbUsgOaN23QsOeVDH_O6r49jQ6w2tmjJKGxBvu0sxvIxIl2Ym9q2O3301SomNEzdZF6dJFWLY-dioWlHxxzATBAAJq3u7VgkgeiDOrK1TpDBX1dox6TbUDxWrOo9wRIjvR" height="200" width="auto" /><br><br>]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v4qPUpbUsgOaN23QsOeVDH_O6r49jQ6w2tmjJKGxBvu0sxvIxIl2Ym9q2O3301SomNEzdZF6dJFWLY-dioWlHxxzATBAAJq3u7VgkgeiDOrK1TpDBX1dox6TbUDxWrOo9wRIjvR</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.219705,22.989361,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>ROBI in house創意料理餐廳</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v6hOasBSMYyYmI7rO34899y8Gg0wq-3_gm-QB6ksuD8XtRogVvu7xkK1AtmyhmMXX-JgDIvJrjmsrwUqX_E-JaSeOdoP4OeiRuKXAIOnhBzlTJq18A5oC2cBw5lvxgYiuRkOaU" height="200" width="auto" /><br><br>]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v6hOasBSMYyYmI7rO34899y8Gg0wq-3_gm-QB6ksuD8XtRogVvu7xkK1AtmyhmMXX-JgDIvJrjmsrwUqX_E-JaSeOdoP4OeiRuKXAIOnhBzlTJq18A5oC2cBw5lvxgYiuRkOaU</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.179102,22.99535,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>CosbySaloon</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v6vO0-Iqd8AxScyp5RQ5REc_y63UeFXgbJYdWWoLyZHVqFhbzg4_Am49ho8_2dHSVhhR-FL62xKTi5l1QkI1u7A3kC_e8Ea9LQ3tTsnPZse5UQYO3s7hvO9bKCxgDW7G_y1SGI" height="200" width="auto" /><br><br>]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v6vO0-Iqd8AxScyp5RQ5REc_y63UeFXgbJYdWWoLyZHVqFhbzg4_Am49ho8_2dHSVhhR-FL62xKTi5l1QkI1u7A3kC_e8Ea9LQ3tTsnPZse5UQYO3s7hvO9bKCxgDW7G_y1SGI</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.20764,22.998891,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>漢堡跳舞西門店</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v7_QXi-Ddy81tYCJNSGgxbEhCMy7QNzF2g2hsR7aFMm72w5K_8hcQmnLYSNsM_wDku2DldYGVAAoQRgLkpBPZIlbhqqXb03kus14w6wyX0kfPzxpOTArRmx5kQNJzyN27b-Bg" height="200" width="auto" /><br><br>]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v7_QXi-Ddy81tYCJNSGgxbEhCMy7QNzF2g2hsR7aFMm72w5K_8hcQmnLYSNsM_wDku2DldYGVAAoQRgLkpBPZIlbhqqXb03kus14w6wyX0kfPzxpOTArRmx5kQNJzyN27b-Bg</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.197075,22.984842,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>可可貝里美式餐廳</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v7t0n0qlYxYuyajmZQ9KkPqoLwcmhKrz6PLr47hohHKE2WIePGrPUgq4N0aopVax_jGwqcN_7-6Ya7SnaH9YN5-ngJKawArmcZqW1UNL2cXoH8Ppzoi1R_0RcqFwOpQQ6AJdB8" height="200" width="auto" /><br><br>]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v7t0n0qlYxYuyajmZQ9KkPqoLwcmhKrz6PLr47hohHKE2WIePGrPUgq4N0aopVax_jGwqcN_7-6Ya7SnaH9YN5-ngJKawArmcZqW1UNL2cXoH8Ppzoi1R_0RcqFwOpQQ6AJdB8</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.213239,22.993913,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>旭屋牛丼專賣</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v4Ih3J1aZjqcOEH-gEEUKNmDQtORzBp8tSyvbXaMg8U1FmuDbF1uQ2UbESdrVet4ZOeL93-mT0oJ_vpoWCbYz-TulLinth_-E10wnzTORAhrG1fs3d6M2XXwxy9GocIi9k1eFM" height="200" width="auto" /><br><br>]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v4Ih3J1aZjqcOEH-gEEUKNmDQtORzBp8tSyvbXaMg8U1FmuDbF1uQ2UbESdrVet4ZOeL93-mT0oJ_vpoWCbYz-TulLinth_-E10wnzTORAhrG1fs3d6M2XXwxy9GocIi9k1eFM</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.203258,22.993924,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>小星星義大利莊園VillaMiniStar</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v4Vzs45mm1Q6ozd_zBFr6HdYxdoL9lSaJhnLp9V-friINeEatZMQV7YqF5j1E4S9mci3cQteyvn1fHNeNoCbjGyiGaqCDfnMAkhDDMvdXuY85ajmNkmsUct_7Nb6J5zXgh38A" height="200" width="auto" /><br><br>]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v4Vzs45mm1Q6ozd_zBFr6HdYxdoL9lSaJhnLp9V-friINeEatZMQV7YqF5j1E4S9mci3cQteyvn1fHNeNoCbjGyiGaqCDfnMAkhDDMvdXuY85ajmNkmsUct_7Nb6J5zXgh38A</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.205624,22.983502,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>瑪莉洋房</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v6otGDNLMRyX7RTgn1wmAouRsgsM45ACJ0WsUfjVNUp51es_6FVmmuPKJY5ofK2Vy2sXNoSINjd0j7hZiFc1Iiop_CwvIa9oMrsqI5D8avJuTDJVuTCegCA1lAZ7A" height="200" width="auto" /><br><br>]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v6otGDNLMRyX7RTgn1wmAouRsgsM45ACJ0WsUfjVNUp51es_6FVmmuPKJY5ofK2Vy2sXNoSINjd0j7hZiFc1Iiop_CwvIa9oMrsqI5D8avJuTDJVuTCegCA1lAZ7A</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.182967,22.992661,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>AJ Burger</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v4xtCLVBGH3689LuueK90WhmmOOyKwqRD4pFOAGO7ikohoU9UPb-ksPZnGIyQNGKgjoBxwEtS8PGOkSdNIa_hsYiuawwJg5sGbbgMTUHgffQC48js-7rPdJ7_COmHYuMEN1nM_s" height="200" width="auto" /><br><br>]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v4xtCLVBGH3689LuueK90WhmmOOyKwqRD4pFOAGO7ikohoU9UPb-ksPZnGIyQNGKgjoBxwEtS8PGOkSdNIa_hsYiuawwJg5sGbbgMTUHgffQC48js-7rPdJ7_COmHYuMEN1nM_s</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.21452,22.993777,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Bogie Burger</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v5qzS9iJ35mtw8Fs-FaHnMukjkvFAmZMYV99ma6f14Xa4Pulig1D9gH-JBx7J3mFYJPmh3ChDJUHKxjrbKHpV5kuyv7PVb-1HKyIgeEdISNlwBb3WVKOq-GAITs97X7H-10lZVD" height="200" width="auto" /><br><br>]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v5qzS9iJ35mtw8Fs-FaHnMukjkvFAmZMYV99ma6f14Xa4Pulig1D9gH-JBx7J3mFYJPmh3ChDJUHKxjrbKHpV5kuyv7PVb-1HKyIgeEdISNlwBb3WVKOq-GAITs97X7H-10lZVD</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.205822,22.990045,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>XM麻辣鍋</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v6G05LCvoRAlJd6OfqKq2vmF2WXDnMa92dh4M2FNC_otmDYMxb1hlyNE0UGMP7qHi9WZDVjFJsHMp9j4-NDjSjA_DAjz0bBoVCvN2q45qlA7yr_LyM0SGzPi30kAeOWpvoihBJn" height="200" width="auto" /><br><br>]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v6G05LCvoRAlJd6OfqKq2vmF2WXDnMa92dh4M2FNC_otmDYMxb1hlyNE0UGMP7qHi9WZDVjFJsHMp9j4-NDjSjA_DAjz0bBoVCvN2q45qlA7yr_LyM0SGzPi30kAeOWpvoihBJn</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.215631,22.982401,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>原燒優質原味燒肉</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v4ltPVqv0bsUDEBCRWjWHMJhY3IbiHRDxLM4-_JIz0m2zzRYyOQA8Ksdemsq-GwrdRy3momTgEqjdZ7QDb0G2sEkpN_hyNZI0jaVxv59SntGy1LDhrghvXjeTifno-F3UIjjYg" height="200" width="auto" /><br><br>]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v4ltPVqv0bsUDEBCRWjWHMJhY3IbiHRDxLM4-_JIz0m2zzRYyOQA8Ksdemsq-GwrdRy3momTgEqjdZ7QDb0G2sEkpN_hyNZI0jaVxv59SntGy1LDhrghvXjeTifno-F3UIjjYg</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.184121,22.98929,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>高麗館</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v7cQHQkzmK-_GUmahOCj3-yarAj5mMCgCX-mhCRTtupUiV0iv4_5opwUK3nqKa0GVkJ0o0_PbEVepHyihvSZZ2SkPqnKVuaeGKZCch7rbtwu74YiL8MdXuTc_qjGJd0-S6je6nQ" height="200" width="auto" /><br><br>]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v7cQHQkzmK-_GUmahOCj3-yarAj5mMCgCX-mhCRTtupUiV0iv4_5opwUK3nqKa0GVkJ0o0_PbEVepHyihvSZZ2SkPqnKVuaeGKZCch7rbtwu74YiL8MdXuTc_qjGJd0-S6je6nQ</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.223765,23.002843,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>香格里拉台南遠東大飯店-遠東Cafe</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v7pxQQjJBQwvbe8zHyfom38Y0u79-3TzseSXFjtSZs09cEj9zkKe4FzjPrD1FcTaN9IKXUnp5sf6MkH_AOi8yQDNFbwLs8IWyfecEYFcr8BaT6K-kcmgtGX0jL6sSBLaKw-4h8" height="200" width="auto" /><br><br>]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v7pxQQjJBQwvbe8zHyfom38Y0u79-3TzseSXFjtSZs09cEj9zkKe4FzjPrD1FcTaN9IKXUnp5sf6MkH_AOi8yQDNFbwLs8IWyfecEYFcr8BaT6K-kcmgtGX0jL6sSBLaKw-4h8</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.213599,22.996881,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>清閣水樓</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v5GZUDP1G7SJALbpY2td-tUQjlzRiKDtjyLs-wNbrdT_RXvTm_kcK8faEt18BUKPl_P4L7SV6DODyVkrZZPeQJrCGVin1bwKf3iJwqlv3f8o4weHdATAr4XtqF_rpONctFw19hW" height="200" width="auto" /><br><br><br><br><img src="https://lh3.googleusercontent.com/umsh/AN6v0v5PZVtUPIOD7EcRRlAFGjBS7EERG5Ppk-earWX_mubjId7EjEzhQ8xuYg" height="200" width="auto" />]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v5GZUDP1G7SJALbpY2td-tUQjlzRiKDtjyLs-wNbrdT_RXvTm_kcK8faEt18BUKPl_P4L7SV6DODyVkrZZPeQJrCGVin1bwKf3iJwqlv3f8o4weHdATAr4XtqF_rpONctFw19hW https://lh3.googleusercontent.com/umsh/AN6v0v5PZVtUPIOD7EcRRlAFGjBS7EERG5Ppk-earWX_mubjId7EjEzhQ8xuYg</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.217739,22.979571,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Feed Me美式餐廳</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v4Iwv4MUwOaoggXXuoXW-xLGd2pCDtsBXt39wFlVdORoHzrvJuLuW0HVmQrDEx-lDm-k-KM-vibgO2GoFQdlT33tDPRnZ1ddd07rRdrLq4zMwhKkQfA9BGphMIr2Mi26zkTsQ" height="200" width="auto" /><br><br>]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v4Iwv4MUwOaoggXXuoXW-xLGd2pCDtsBXt39wFlVdORoHzrvJuLuW0HVmQrDEx-lDm-k-KM-vibgO2GoFQdlT33tDPRnZ1ddd07rRdrLq4zMwhKkQfA9BGphMIr2Mi26zkTsQ</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.227081,23.018595,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>JOKER</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v719UVekcAsPk1G5sYIHSPKldJelhKsJuLA5Cufucs33Kj7obBmp6nUNJ2AF2lPvh9wYMTjPihRmKBOG2DoBo-Z9OT-_go6GVszoX2x6ck_CvbH89FSYiEjoIgsNy1Cx-JwBeE" height="200" width="auto" /><br><br>]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v719UVekcAsPk1G5sYIHSPKldJelhKsJuLA5Cufucs33Kj7obBmp6nUNJ2AF2lPvh9wYMTjPihRmKBOG2DoBo-Z9OT-_go6GVszoX2x6ck_CvbH89FSYiEjoIgsNy1Cx-JwBeE</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.223126,22.99367,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>翻滾吧，蛋捲!</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v5Uoui6vU3TVFBc48P5PJFGWZdLg5nR1stSHGdrJCH91-CYRMq1EU1S3hqCGl6jj3ToALAZ4fWeDj0nnXkn9oc9aeerRlt50PwngNGdLbalb8jWTHuTPYNib5tJDeM1wBHR4-8c" height="200" width="auto" /><br><br>食記。翻滾吧！蛋捲 - 份量十足的美式早午餐 (http://microtravel.weebly.com/1/post/2013/04/15.html)]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v5Uoui6vU3TVFBc48P5PJFGWZdLg5nR1stSHGdrJCH91-CYRMq1EU1S3hqCGl6jj3ToALAZ4fWeDj0nnXkn9oc9aeerRlt50PwngNGdLbalb8jWTHuTPYNib5tJDeM1wBHR4-8c</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.224955,22.990802,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>雙魚二次方Pisces2ndPower美式漢堡</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v6hWA03F1CpwNAZgPPRirMPiaiNdrcYbiP6knPza4JgsmAo9xtrEyjHPC9M_WrUlruIzCvMW7lCB17owP6FGSD_gkYJCanJccHuKQ88P7s81dC3h8Xj1BOVDcM1o-iOMgtoZtw" height="200" width="auto" /><br><br>]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v6hWA03F1CpwNAZgPPRirMPiaiNdrcYbiP6knPza4JgsmAo9xtrEyjHPC9M_WrUlruIzCvMW7lCB17owP6FGSD_gkYJCanJccHuKQ88P7s81dC3h8Xj1BOVDcM1o-iOMgtoZtw</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.216052,22.988342,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>漢堡跳舞東安店</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v4Io3a2pTwNKRVOGaRkYaDzWiZ20F6sMBTire0VZZzHvefFoqLwjA-nlhaJEKJ3hqJdYdkjlY16oO3BYe5ca6gseUpqmRNL3eZ9HjiEwSJdoyt0JIAMR1lWqe2jjA8Se206" height="200" width="auto" /><br><br>]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v4Io3a2pTwNKRVOGaRkYaDzWiZ20F6sMBTire0VZZzHvefFoqLwjA-nlhaJEKJ3hqJdYdkjlY16oO3BYe5ca6gseUpqmRNL3eZ9HjiEwSJdoyt0JIAMR1lWqe2jjA8Se206</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.226787,22.991504,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>INS飲食坊</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v44lrfBFekGZMuteFqfmtwSe46WyGqDLEF3x_X-qJjG-u7nm67JKUARPeG6BrSca7v3OBFnjwnPFiKF1ZD4cwEePevXEJaucamKZcflqKiJcegumTTS9Dl4zv61I_YxfPfyWPg" height="200" width="auto" /><br><br>食記。IN'S飲食坊 - 小巷中的港式料理、海南雞專賣 (http://microtravel.weebly.com/1/post/2013/04/ins.html)]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v44lrfBFekGZMuteFqfmtwSe46WyGqDLEF3x_X-qJjG-u7nm67JKUARPeG6BrSca7v3OBFnjwnPFiKF1ZD4cwEePevXEJaucamKZcflqKiJcegumTTS9Dl4zv61I_YxfPfyWPg</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.222811,22.99371,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>鯊魚咬土司成功店</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v62XmpHdAhRm6o2CGx_gX1nlGRbxVxO6TGI9fyf20p91k_ZI4lDEtQxuYaSxbCYfVZeZA0xNcYasi7RAvll3ebuvdQnETT_kMQ6R3MWPYqsG6WLowv0NSRCUr3_Aujaona0_SL-" height="200" width="auto" /><br><br>]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v62XmpHdAhRm6o2CGx_gX1nlGRbxVxO6TGI9fyf20p91k_ZI4lDEtQxuYaSxbCYfVZeZA0xNcYasi7RAvll3ebuvdQnETT_kMQ6R3MWPYqsG6WLowv0NSRCUr3_Aujaona0_SL-</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.208754,22.997552,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>永林牛肉火鍋</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v6YHMBAdNaK7Jt9vcOrLK--g5dQqww_RHBa1FWG_Y41TyNM1y57Ia-rdKozgdpeZuC2QBHy1SbqyFiiL7EQVdWfKbRTfkgIq2T8zZyyh0K21JsPDVKyHdm2bVh3hlCGNan6a-z5" height="200" width="auto" /><br><br>]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v6YHMBAdNaK7Jt9vcOrLK--g5dQqww_RHBa1FWG_Y41TyNM1y57Ia-rdKozgdpeZuC2QBHy1SbqyFiiL7EQVdWfKbRTfkgIq2T8zZyyh0K21JsPDVKyHdm2bVh3hlCGNan6a-z5</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.226881,23.002364,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>陶板屋 台南勝利店</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v7kLDgsjotTamLpp5zxV8-yOm4LmDSpMY1j_ZaRjg6BGZKR4bllG_aAt-KhGVnsnFw-j-izswuQhqI-FxeP5tp4P1uCUJyzGTTEZfp0obejSyiSrNf8MUrJHzha-Xa0W0PH51g" height="200" width="auto" /><br><br>]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v7kLDgsjotTamLpp5zxV8-yOm4LmDSpMY1j_ZaRjg6BGZKR4bllG_aAt-KhGVnsnFw-j-izswuQhqI-FxeP5tp4P1uCUJyzGTTEZfp0obejSyiSrNf8MUrJHzha-Xa0W0PH51g</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.21821,22.995454,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>邦喬諾</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v5kPlSIgF7rtKfIQDFx7INC29iK-txARscFZ919ImVbjHRhZY1R_CbgtBjmEVu5tmWrsS3uhD0XJGTLIfO1D_vaplWu9SlxzbOOq60RmST5cwA92i4VMfyGxSnexrBeXH93pQg" height="200" width="auto" /><br><br>]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v5kPlSIgF7rtKfIQDFx7INC29iK-txARscFZ919ImVbjHRhZY1R_CbgtBjmEVu5tmWrsS3uhD0XJGTLIfO1D_vaplWu9SlxzbOOq60RmST5cwA92i4VMfyGxSnexrBeXH93pQg</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.224954,22.985533,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Jerrys異國美食餐廳</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v5HTMFygYWg4rsxmIHlXoGlNDNtGiROIpYyg8JBKxWA16yD_qjp29g8nwkm7FWqLewEsr22BxcJF8kNROF_KC9cCJWfGv7vgHHHQ6_MVqNoERTvrsUqZbFV6tQZ" height="200" width="auto" /><br><br>]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v5HTMFygYWg4rsxmIHlXoGlNDNtGiROIpYyg8JBKxWA16yD_qjp29g8nwkm7FWqLewEsr22BxcJF8kNROF_KC9cCJWfGv7vgHHHQ6_MVqNoERTvrsUqZbFV6tQZ</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.212494,22.993079,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>鵪鶉晚餐</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v53TrVCUDSuXqjXMzEmLGIcT-bOpfDLBhscNmahq3Nr8X9XrCBcAJduvg5gxCPmQ_2npWlPuCheLzIiJDY0WpJi91XdGCTZ5FIZibvFyd8sinJw8T9L32exVDo6" height="200" width="auto" /><br><br>食記。鵪鶉晚餐 - 滿分的海陸大餐 (http://microtravel.weebly.com/1/post/2013/02/3.html)]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v53TrVCUDSuXqjXMzEmLGIcT-bOpfDLBhscNmahq3Nr8X9XrCBcAJduvg5gxCPmQ_2npWlPuCheLzIiJDY0WpJi91XdGCTZ5FIZibvFyd8sinJw8T9L32exVDo6</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.208355,22.988304,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>宇味拉麵</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v6oKYFxlhExu8q9D4xCQc9Pq3YzTe9WRMpkJ9fOONi1ouZGnMDfgPCSwx4V4MBbQdKDDS40Z7sr6q_HyOTKlP_9ODDeVns5VRjCmyTEbD4yezOWb_N1hvGGK8R_3Q" height="200" width="auto" /><br><br>食記。宇味拉麵 - 和風精神、在地口味 (http://microtravel.weebly.com/1/post/2013/03/5.html)]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v6oKYFxlhExu8q9D4xCQc9Pq3YzTe9WRMpkJ9fOONi1ouZGnMDfgPCSwx4V4MBbQdKDDS40Z7sr6q_HyOTKlP_9ODDeVns5VRjCmyTEbD4yezOWb_N1hvGGK8R_3Q</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.198259,22.998219,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>大俠愛吃漢堡堡(台南店)</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v6rx8K5MSaEWSULemHiT5lONnjRjyDJrN-iILaJW14L3TlFc8MoF13SZivsrkZoPqFpCNmgEbrIAzYSTALvAl5BvTxpEqwZ-IewrLB6CttXNfiKw86D56ylnIZRaQ" height="200" width="auto" /><br><br>食記。大俠愛吃漢堡堡 (http://microtravel.weebly.com/1/post/2013/03/6.html)]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v6rx8K5MSaEWSULemHiT5lONnjRjyDJrN-iILaJW14L3TlFc8MoF13SZivsrkZoPqFpCNmgEbrIAzYSTALvAl5BvTxpEqwZ-IewrLB6CttXNfiKw86D56ylnIZRaQ</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.233496,22.996031,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>麵屋列</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v5iYvxkNUbHFl-jid_JmyKWdZfWg3SZLQJKg6FIhMsZlXdJzw4-JUty6iE1PdrwbUuvGNJYk3UPsrujXWJSbW-sMXvX72AGbEzx6EH2rbGdfikRY9r6rNYANvlAmQ" height="200" width="auto" /><br><br>食記。麵屋列 - 一生懸麵，日式拉麵 (http://microtravel.weebly.com/1/post/2013/03/7.html)]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v5iYvxkNUbHFl-jid_JmyKWdZfWg3SZLQJKg6FIhMsZlXdJzw4-JUty6iE1PdrwbUuvGNJYk3UPsrujXWJSbW-sMXvX72AGbEzx6EH2rbGdfikRY9r6rNYANvlAmQ</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.208249,22.989882,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>東京豚骨拉麵</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v6ETtGImMGGiUoKINjsiqg-0gxtzV9yIaqjo4VwvFHmIgiOwhe2St8_bi9un1uv72ZssmHLjjBeGpnJI1D-smKKViJPChKWyGL1QVfDRFm4_bStHPk9AS7LG02qZopx76I" height="200" width="auto" /><br><br>食記。東京豚骨拉麵 - 濃郁豚骨湯頭 @ 台南 (http://microtravel.weebly.com/1/post/2013/05/16.html)]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v6ETtGImMGGiUoKINjsiqg-0gxtzV9yIaqjo4VwvFHmIgiOwhe2St8_bi9un1uv72ZssmHLjjBeGpnJI1D-smKKViJPChKWyGL1QVfDRFm4_bStHPk9AS7LG02qZopx76I</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.182285,22.992735,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>這是一間漢堡店</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v5WTDFKePYF7Pazud_8zkLQ8AqWR5VNGNBgkVBUorj6lrBrhtMP7QM-YQ5_hN_BGyWXDs1-0v2HRIjKzcDkNrY92LC9mZG9hznBzHtFTzbt7EObD_7HTtcoxF48rPKg3iWl" height="200" width="auto" /><br><br>食記。這是一間漢堡店-小巧美味漢堡 @ 台南 (http://microtravel.weebly.com/1/post/2013/06/20.html)]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v5WTDFKePYF7Pazud_8zkLQ8AqWR5VNGNBgkVBUorj6lrBrhtMP7QM-YQ5_hN_BGyWXDs1-0v2HRIjKzcDkNrY92LC9mZG9hznBzHtFTzbt7EObD_7HTtcoxF48rPKg3iWl</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.205706,22.984575,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>米蘭西餐</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v4LxvU3QbuTDP0OccbjUCUazyamQZa9AmN-SKHQLURtWNf8wUEcnFIqFKiqMIy4hS4Sw2yTRayj5iNRdS1FHMslRIauf1ulU_BC0WxqP1A-EjclXh4BzFmdEOX1vvODSYvmFrlBfOtZ0A" height="200" width="auto" /><br><br>食記。米蘭西餐 - 老字號義法料理西餐廳 @ 台南 (http://microtravel.weebly.com/1/post/2013/07/23.html)]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v4LxvU3QbuTDP0OccbjUCUazyamQZa9AmN-SKHQLURtWNf8wUEcnFIqFKiqMIy4hS4Sw2yTRayj5iNRdS1FHMslRIauf1ulU_BC0WxqP1A-EjclXh4BzFmdEOX1vvODSYvmFrlBfOtZ0A</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.205542,22.983794,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>八峰亭日式拉麵</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v7zkSCwwBBfhopzuf0XaGDVykgkxAhlBwn8kVo03BBeLcBS3xUNqa_r7aZeS77EDlJDPFq9TnIy5It50FoYGmt1K4pNwXDPc7PDHfKMRUOggzXGXmmnrgAczG1AsFGHFkN3Ut5tryGI" height="200" width="auto" /><br><br>食記。八峰亭日式拉麵 - 排隊要有同理心之限量拉麵 @ 台南 (http://microtravel.weebly.com/1/post/2013/08/24.html)]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v7zkSCwwBBfhopzuf0XaGDVykgkxAhlBwn8kVo03BBeLcBS3xUNqa_r7aZeS77EDlJDPFq9TnIy5It50FoYGmt1K4pNwXDPc7PDHfKMRUOggzXGXmmnrgAczG1AsFGHFkN3Ut5tryGI</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.210521,22.991746,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>小香港茶餐廳</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v4F-GbKeKhrHzI3Rm0V6NDRi1i1_SRcb3f-Tfy7ejmIXeZ9Ail_kGoPSrLlrenzyAzL4hKrU8cx1ECmhiI2pSiJy7lrn_8yvPt-PHPJ4hlBuTugKOAbFiC39RabJdwerZ1oTtA-V76S-A" height="200" width="auto" /><br><br>食記。小香港茶餐廳 - 小小餐廳、多樣選擇 @ 台南 (http://microtravel.weebly.com/1/post/2013/10/28.html)]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v4F-GbKeKhrHzI3Rm0V6NDRi1i1_SRcb3f-Tfy7ejmIXeZ9Ail_kGoPSrLlrenzyAzL4hKrU8cx1ECmhiI2pSiJy7lrn_8yvPt-PHPJ4hlBuTugKOAbFiC39RabJdwerZ1oTtA-V76S-A</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.195026,22.994552,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Mr. 拉麵</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v5WOwo4hN0fJu4vlR5MwCKGXY6-T9TMwr3gXuT_KFk4IjjYIO3JkTl8akpjdfAskjmJJCdyeV4bzDj-NTpJxTHqQHfgjN0XbrsnqKin3GQ1QNCKc-GR6B1aH35-CitMgDQJ4GyeNECFdw" height="200" width="auto" /><br><br>食記。Mr. 拉麵 - 湯濃麵Q九州豚骨日式拉麵 @ 台南 (http://microtravel.weebly.com/1/post/2013/11/mr-ramen.html)]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v5WOwo4hN0fJu4vlR5MwCKGXY6-T9TMwr3gXuT_KFk4IjjYIO3JkTl8akpjdfAskjmJJCdyeV4bzDj-NTpJxTHqQHfgjN0XbrsnqKin3GQ1QNCKc-GR6B1aH35-CitMgDQJ4GyeNECFdw</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.218017,22.991638,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>勾勾鍋 鴛鴦火鍋</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v5Oucpp2vnN8a9TnLHDMCX-edo2Ps1AcPqp0Q1sbG3VNKqFMJlC3ldLVanNqaC2kVvpWIsYex-B-5hMF5Baso6gnbd2aWQKADgBHJt8eBZnyzwmXT_X9wuhyfqqTpJJzWVSiOzIfKhN" height="200" width="auto" /><br><br>食記。勾勾鍋 鴛鴦火鍋- 多種湯頭、精緻火鍋 @ 台南 (http://microtravel.weebly.com/blog/gogohotpot)]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v5Oucpp2vnN8a9TnLHDMCX-edo2Ps1AcPqp0Q1sbG3VNKqFMJlC3ldLVanNqaC2kVvpWIsYex-B-5hMF5Baso6gnbd2aWQKADgBHJt8eBZnyzwmXT_X9wuhyfqqTpJJzWVSiOzIfKhN</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.210524,22.989116,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>bistro 88</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v7hcMt_kk_lwU3YkvCwmiXdj8QkHSNdg1lb5pA7cljFoFjQiY9K-kqEgnb0k5O_CQt1_qJpTVj_IAbggNgGrLTHdfKaoqtQ4HcRNOWXjIM-65_hpPKS4hZfEg9wB3E5XlBE1M512ddq0A" height="200" width="auto" /><br><br>食記。bistro 88 義法餐酒館 - 慶生聚餐好去處 @ 台南小西門 (http://microtravel.weebly.com/blog/bistro-88)]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v7hcMt_kk_lwU3YkvCwmiXdj8QkHSNdg1lb5pA7cljFoFjQiY9K-kqEgnb0k5O_CQt1_qJpTVj_IAbggNgGrLTHdfKaoqtQ4HcRNOWXjIM-65_hpPKS4hZfEg9wB3E5XlBE1M512ddq0A</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.198906,22.988477,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>三十八番</name>
+        <description><![CDATA[食記。三十八番居酒屋 - 適合聚餐小酌的日式家庭料理<br>http://microtravel.weebly.com/blog/sanshibafan]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <Point>
+          <coordinates>
+            120.202079,22.998146,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>炸雞洋行 榮譽店</name>
+        <description><![CDATA[食記。炸雞洋行榮譽店 - 薄皮多汁古早味炸雞<br>http://microtravel.weebly.com/blog/chicken-house]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <Point>
+          <coordinates>
+            120.2192225,22.9755394,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>米谷手作料理食堂</name>
+        <description><![CDATA[食記。米谷手作料理食堂 - 平價定食丼飯 試吃<br>http://microtravel.weebly.com/blog/migu]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <Point>
+          <coordinates>
+            120.2253735,22.9768312,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>梅光軒北海道旭川拉麵 南紡夢時代店</name>
+        <styleUrl>#icon-503-DB4436-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            120.233104,22.990665,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>米豆麥。Me Do Mind</name>
+        <styleUrl>#icon-503-DB4436-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            120.2279899,22.986536,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>勝利早點</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v4DzOlR3AYv9m-OIgoiuN9Cg6QS2eh7s-XTy_6XEZzsvZwtKmgUHv65CtVSfG330uGO02ymHNvfITK45DNT80nI9BLf8JjVc1PycknnILm-SBbrKVVaeVTKN462HqxcxfGVEjE" height="200" width="auto" /><br><br>豬肉蛋餅必吃！]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v4DzOlR3AYv9m-OIgoiuN9Cg6QS2eh7s-XTy_6XEZzsvZwtKmgUHv65CtVSfG330uGO02ymHNvfITK45DNT80nI9BLf8JjVc1PycknnILm-SBbrKVVaeVTKN462HqxcxfGVEjE</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.217934,22.994663,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>阿村第二代牛肉湯</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v6Kc8TXL1YX5q16gL6hovt7CxMH4xMrocfsl4OvCW36g5KaDFFdcCZel90hsS0cKQDTIgPoI5ygksSZe759PlEUuwo3G0IL7Nl8-y5H3wXL2LYbQrupTUsn-OOSERp0d6YRUBXJ" height="200" width="auto" /><br><br>]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v6Kc8TXL1YX5q16gL6hovt7CxMH4xMrocfsl4OvCW36g5KaDFFdcCZel90hsS0cKQDTIgPoI5ygksSZe759PlEUuwo3G0IL7Nl8-y5H3wXL2LYbQrupTUsn-OOSERp0d6YRUBXJ</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.196638,22.990209,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>阿鳳浮水虱目魚羹</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v7xFdQvNNjmEZpVxEgvtHqrePYm0cKHnEzc7lyOqz0pOE2JTzx9emLlIfjYFrZW340mglS6NfN1QKYkSMDPe-0VCNkz4_5BWXJECZyAbMCEWNtMUIqNxpUPlYKPZ1UAtvxII1iN" height="200" width="auto" /><br><br>]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v7xFdQvNNjmEZpVxEgvtHqrePYm0cKHnEzc7lyOqz0pOE2JTzx9emLlIfjYFrZW340mglS6NfN1QKYkSMDPe-0VCNkz4_5BWXJECZyAbMCEWNtMUIqNxpUPlYKPZ1UAtvxII1iN</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.196346,22.990278,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>府城牛肉湯</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v7BLCnTA19m9NHwKIwCw38F_hFr4KLRcGcNUp2oqcZI8BAfiJVPk3SDjVYxqYW1TgjN2Wjumzlycq-c-SP3kUIdWwafHF7KVmFWy5RMRnp9sJTe7aMlO6wsW0scy9VA9kmKj8c" height="200" width="auto" /><br><br>府城牛肉湯 - 美味的牛肉肉燥飯 @ 台南 (http://microtravel.weebly.com/1/post/2013/04/12.html)]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v7BLCnTA19m9NHwKIwCw38F_hFr4KLRcGcNUp2oqcZI8BAfiJVPk3SDjVYxqYW1TgjN2Wjumzlycq-c-SP3kUIdWwafHF7KVmFWy5RMRnp9sJTe7aMlO6wsW0scy9VA9kmKj8c</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.19319,22.991318,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>上富小吃</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v6lgeg1BVLM6yL4bCy7AciYp6pGX6wtlDrWXt3L-k-ZITXWu1WhX08hbM_JmQu66479Wa5NdL4R4b0irMm0PmvyW2BSEXrXJg5eJTbvMCXsRP96EZZB5lEkLX2Nwmss6r_wxIG2" height="200" width="auto" /><br><br>]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v6lgeg1BVLM6yL4bCy7AciYp6pGX6wtlDrWXt3L-k-ZITXWu1WhX08hbM_JmQu66479Wa5NdL4R4b0irMm0PmvyW2BSEXrXJg5eJTbvMCXsRP96EZZB5lEkLX2Nwmss6r_wxIG2</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.211115,22.984294,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>一點刈包</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v51uHy7PlJB7dDvkLf5YePy5JRYVRXa35xSvmzMNY8GLUlBkeY9gW13J4IzJOMGqhGYaYoMx-NLY9Y7i9aLGi62a0MGRJsjIKx_GfLULSv2cRehIm0xqhbxoqZzpZNkmKzmkx8" height="200" width="auto" /><br><br>食記。一點刈包 - 熱鬧的傳統宵夜 (http://microtravel.weebly.com/1/post/2013/04/14.html)]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v51uHy7PlJB7dDvkLf5YePy5JRYVRXa35xSvmzMNY8GLUlBkeY9gW13J4IzJOMGqhGYaYoMx-NLY9Y7i9aLGi62a0MGRJsjIKx_GfLULSv2cRehIm0xqhbxoqZzpZNkmKzmkx8</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.227015,22.999982,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>國榮肉臊飯</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v5Y8SgGfj_pSIdO93v_MUKpEsW9ArMg9kPed1OMh8Rk6aAnNqmFkMR0mAUoN6livowOIehjiy4V6imK9QIyax4ktf5nzVyoAHgEmyvsMrKv546FQnBdN90p5boXLDMROlcLrHF8" height="200" width="auto" /><br><br>]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v5Y8SgGfj_pSIdO93v_MUKpEsW9ArMg9kPed1OMh8Rk6aAnNqmFkMR0mAUoN6livowOIehjiy4V6imK9QIyax4ktf5nzVyoAHgEmyvsMrKv546FQnBdN90p5boXLDMROlcLrHF8</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.211003,22.984325,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>阿明豬心冬粉</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v6JiZ7NHkb_lMImVRHCP13XrQyoCO0AXw-6Hy_NlZt5gl46IU8zD8HKHY_puv4pxhn3Cwgq3su5iy0Zv2Y9LzZpZ4kkW-mKGfuQSeLuJRFPwg56ZryJqd64vPmjRyUPtpbb5Rta" height="200" width="auto" /><br><br>]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v6JiZ7NHkb_lMImVRHCP13XrQyoCO0AXw-6Hy_NlZt5gl46IU8zD8HKHY_puv4pxhn3Cwgq3su5iy0Zv2Y9LzZpZ4kkW-mKGfuQSeLuJRFPwg56ZryJqd64vPmjRyUPtpbb5Rta</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.196113,22.990507,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>林家白糖粿</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v5K-p1YeB4_D0UmPA0jhpMSw42cx7YQinbbN_WRa-S_vEZn6-ARV8GTf2gF6tDoAdm-hQF7xhvB4wfBgn2ClFVpoX7HSCa0F_0CSpt3XYZA7NrqfvaX5Oujis-eHlxEVf1LkFE8" height="200" width="auto" /><br><br>友愛街、國華街交叉口，鐘錶行前阿嬤擺攤的小攤子。白糖果、蕃薯碰任選三個20元。]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v5K-p1YeB4_D0UmPA0jhpMSw42cx7YQinbbN_WRa-S_vEZn6-ARV8GTf2gF6tDoAdm-hQF7xhvB4wfBgn2ClFVpoX7HSCa0F_0CSpt3XYZA7NrqfvaX5Oujis-eHlxEVf1LkFE8</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.197173,22.991958,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>阿川紅燒魚土魠魚羹</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v75XIEXqOLMpFNNtr5iTbrJHSutbSNb518DkAqAmHiifHk7S5Ozzir1Bpv-9MeK4InB95nikb95Qp92dxzQBWZzrh7irtu1CazLJ-o-wk705Q6vnpdl__0GhQiaeblkCVNtXkBk" height="200" width="auto" /><br><br>]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v75XIEXqOLMpFNNtr5iTbrJHSutbSNb518DkAqAmHiifHk7S5Ozzir1Bpv-9MeK4InB95nikb95Qp92dxzQBWZzrh7irtu1CazLJ-o-wk705Q6vnpdl__0GhQiaeblkCVNtXkBk</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.195171,22.990416,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>古城豆花庄</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v6CTwhzIniAvJS1xvMNwwOLzat4oI4WwICCs6pwCYI8pJ8FEV0Ss1dcYfWlTbmh14KpEnDhywsepvNbreLNWaEGd8huQMidiu-_gD62dqxmkd1Tl3cjWql5TzrdkF_LR59gM2PJ" height="200" width="auto" /><br><br>]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v6CTwhzIniAvJS1xvMNwwOLzat4oI4WwICCs6pwCYI8pJ8FEV0Ss1dcYfWlTbmh14KpEnDhywsepvNbreLNWaEGd8huQMidiu-_gD62dqxmkd1Tl3cjWql5TzrdkF_LR59gM2PJ</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.231492,23.012644,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>蔡家豬血攤</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v7mYz4NYKSRZQmRUSsVHV4iVVEvppB77QNc7WFW9qnguD75C391qS-s33fkGilQA0npYT7lyi3WCYUTRn9W2NmZZjSaf-qw1p_RTq6d2daIG61mSMrsH_BX_7-GADeYAWGC8V-T" height="200" width="auto" /><br><br>]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v7mYz4NYKSRZQmRUSsVHV4iVVEvppB77QNc7WFW9qnguD75C391qS-s33fkGilQA0npYT7lyi3WCYUTRn9W2NmZZjSaf-qw1p_RTq6d2daIG61mSMrsH_BX_7-GADeYAWGC8V-T</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.202521,22.996719,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>義豐阿川冬瓜茶</name>
+        <styleUrl>#icon-503-DB4436-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            120.202475,22.996602,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>新裕珍餅舖</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v4PnES0n6sjA6fC9nJqXd0jahKbP4g-_PxIFPSr3KSKGUpbcGo20Roi4L_OBsIeLF62jz4jJH0vlOO7wYsMlW1_fKp5vlVEt47X7XvQVohVnzb9vb1b4fIfeAArPjhLxe-1GDQF" height="200" width="auto" /><br><br>]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v4PnES0n6sjA6fC9nJqXd0jahKbP4g-_PxIFPSr3KSKGUpbcGo20Roi4L_OBsIeLF62jz4jJH0vlOO7wYsMlW1_fKp5vlVEt47X7XvQVohVnzb9vb1b4fIfeAArPjhLxe-1GDQF</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.204913,22.994604,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>六千牛肉湯</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v4QNMfqXcj4oafTswGfpoD7dkDLSfSstKI2Jg5VzEjllzNywht4B4fgOtItAfT5plGaZQsbzwGnlYjIJvMZb6G0VVkahfHVSsKbwb_KnJjwpYUsGKfJqIDm4crBHNhj0EZgj-iJ" height="200" width="auto" /><br><br>早上五點開賣，一定要找機會來吃，簡直是「液態牛肉」。]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v4QNMfqXcj4oafTswGfpoD7dkDLSfSstKI2Jg5VzEjllzNywht4B4fgOtItAfT5plGaZQsbzwGnlYjIJvMZb6G0VVkahfHVSsKbwb_KnJjwpYUsGKfJqIDm4crBHNhj0EZgj-iJ</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.194944,22.989183,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>懷舊小棧</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v4RIgPHOvQxWED7TX317KN4RY2-L00gUyMGRM9AiOB9cuUoIIHmSBaP_HKLe8F1rVrxzK6HBCFoqR6vEQhyIeOCcQtMFLYR6IXNmqeVPU-S5eLeVRWsjV1HrEhLgRy9eNjwvBg" height="200" width="auto" /><br><br>]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v4RIgPHOvQxWED7TX317KN4RY2-L00gUyMGRM9AiOB9cuUoIIHmSBaP_HKLe8F1rVrxzK6HBCFoqR6vEQhyIeOCcQtMFLYR6IXNmqeVPU-S5eLeVRWsjV1HrEhLgRy9eNjwvBg</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.205163,22.982637,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>金得春捲</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v7f9l49b9e8O1YL13YPVcPB053AYQWa15o6UXIURUMsdqanTFGbqpKBVG6JrXDYZe7WMoHltU-cdLGSudcDIcvoVKl1mB1gcr4jPuuG4r6ZKDPF0qJ7kkLdJ04uymBa24B7yHg" height="200" width="auto" /><br><br>]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v7f9l49b9e8O1YL13YPVcPB053AYQWa15o6UXIURUMsdqanTFGbqpKBVG6JrXDYZe7WMoHltU-cdLGSudcDIcvoVKl1mB1gcr4jPuuG4r6ZKDPF0qJ7kkLdJ04uymBa24B7yHg</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.199085,22.99769,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>石精臼點心城</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v5iLpDLgW0EzSFQNHo2tSQMar-3vVaXjZEee8ZPpjVHR6VUS21pwd4uIdZu8mffU2z4sUwniKQsED8nYCsKWfE2jHGhH0oo0m6vGJDOOX2Y_U0xwxi201rEVwna01ANU0PIyn4" height="200" width="auto" /><br><br>食記。虎頭府城赤坎風味小吃 - 各種小吃、一次滿足 (http://microtravel.weebly.com/1/post/2013/04/13.html)]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v5iLpDLgW0EzSFQNHo2tSQMar-3vVaXjZEee8ZPpjVHR6VUS21pwd4uIdZu8mffU2z4sUwniKQsED8nYCsKWfE2jHGhH0oo0m6vGJDOOX2Y_U0xwxi201rEVwna01ANU0PIyn4</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.201638,22.997172,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>石精臼牛肉湯</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v6RFFmk3zoakengKpMwqk9Fs_TejSZmwZ28n1EzIqLSPy9OQveONFbh2a6nhKy1-WV511A3XaVBcpke1LNIEPbhBSXWWb1V6nK0d5dy7aueOcqcLfYqxgOEWjohpeX7YejMqcbf" height="200" width="auto" /><br><br>]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v6RFFmk3zoakengKpMwqk9Fs_TejSZmwZ28n1EzIqLSPy9OQveONFbh2a6nhKy1-WV511A3XaVBcpke1LNIEPbhBSXWWb1V6nK0d5dy7aueOcqcLfYqxgOEWjohpeX7YejMqcbf</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.201372,22.997371,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>保哥黑輪</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v5vJizp8IWtWmgeuZcO4W7nvuUSoSOAiwYFxfboGyMmDBHbxoQRImIGLNGa2TcD5E9-M_GpWNCPDIiBGt84gSQdVoLe_HOwzlI4PwTuPqUUnETap8ZRd028rC6dRFJEUMJX55ej" height="200" width="auto" /><br><br>]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v5vJizp8IWtWmgeuZcO4W7nvuUSoSOAiwYFxfboGyMmDBHbxoQRImIGLNGa2TcD5E9-M_GpWNCPDIiBGt84gSQdVoLe_HOwzlI4PwTuPqUUnETap8ZRd028rC6dRFJEUMJX55ej</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.205214,22.989963,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>上海好味道小籠湯包</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v6bk51gRfShgVzgNQzXmFFsShEbiCN3UrwMgdVRKyXRmunBoDJ3E0wuTglpkBctnO9i9pHiOts4K2smq5VFHqtKwr6dxx7FpuhLx3g6zV41XKSloKvbe8A53wtiW4dCB9g6OxdQ" height="200" width="auto" /><br><br>]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v6bk51gRfShgVzgNQzXmFFsShEbiCN3UrwMgdVRKyXRmunBoDJ3E0wuTglpkBctnO9i9pHiOts4K2smq5VFHqtKwr6dxx7FpuhLx3g6zV41XKSloKvbe8A53wtiW4dCB9g6OxdQ</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.226313,22.991537,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>嘉義廖火雞肉飯</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v7OiGH9hFbHPb1cfsesw-wDChCqvyVua8Mc62LkC_MiD7VvQFqLZwfQG_D2U9kbq4KGjqSzjwIuFXaRBD3t9NbPdMs9oZbqy6S7rcdbDTHPACEWTOwqMot3Ju9slw" height="200" width="auto" /><br><br>]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v7OiGH9hFbHPb1cfsesw-wDChCqvyVua8Mc62LkC_MiD7VvQFqLZwfQG_D2U9kbq4KGjqSzjwIuFXaRBD3t9NbPdMs9oZbqy6S7rcdbDTHPACEWTOwqMot3Ju9slw</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.211509,22.984712,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>二五巴</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v7wYGd_Kc4o5FGgEFC87DyTWmSLOuWANTKpogzxBaa3rH5PPwGdhJeP3S0ELsIfU8ff1kQmYGJYzzEivzhiU-3BxpYoaA2giLo0cftvCLhrLbXxXio6tfUtZzQWAA" height="200" width="auto" /><br><br>食記。二五巴水餃 - 現包現做水餃專賣店  @ 台南東區 (http://microtravel.weebly.com/1/post/2013/12/258.html)]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v7wYGd_Kc4o5FGgEFC87DyTWmSLOuWANTKpogzxBaa3rH5PPwGdhJeP3S0ELsIfU8ff1kQmYGJYzzEivzhiU-3BxpYoaA2giLo0cftvCLhrLbXxXio6tfUtZzQWAA</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.227681,22.990794,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>阿億牛肉</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v6rrZ52dgXNwo-bEhygbzaVT8Laly5PY-XqkI-5lS9TIZYVeTXZECmBN7AXBpDtQD6OOdlwwldWN1lUpl8yn-E5vd5qxUeAusG9fVt2d2Wqtj9MdrUwT1Wz9gJ0" height="200" width="auto" /><br><br>]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v6rrZ52dgXNwo-bEhygbzaVT8Laly5PY-XqkI-5lS9TIZYVeTXZECmBN7AXBpDtQD6OOdlwwldWN1lUpl8yn-E5vd5qxUeAusG9fVt2d2Wqtj9MdrUwT1Wz9gJ0</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.211287,22.988422,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>洪家店牛肉麵</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v7KJQ46T0jQ5ZekAAP8fyq6w3kEPwhVB15ujYi55Oofa5BORHp_98bjPlmw2jv8SxNUKSpBM-dDBdlHYoXW20r7o6-qtWfo8tvTm88bwLOGxD_ImN0ib7mjMJQQMKVuYkjeoe1a_WxJVQAmQMdItJn4gF1_n0lEwoiJ" height="200" width="auto" /><br><br>]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v7KJQ46T0jQ5ZekAAP8fyq6w3kEPwhVB15ujYi55Oofa5BORHp_98bjPlmw2jv8SxNUKSpBM-dDBdlHYoXW20r7o6-qtWfo8tvTm88bwLOGxD_ImN0ib7mjMJQQMKVuYkjeoe1a_WxJVQAmQMdItJn4gF1_n0lEwoiJ</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.2363,23.000662,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>雙全紅茶</name>
+        <styleUrl>#icon-503-DB4436-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            120.199313,22.992437,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>阿牛牛肉湯</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v5Kt2uuTLnSa3Q3ftTArfxaCukCn5X6vHA8bAVHogkZWsyCP-kdWO0jfkowN-PNAwqQfT--r1tSEk9T_d-5uyXGoZ2Od7ziHH-J_V5eFJ9OK0QXJWeaOCiII_HfvSmZHcg" height="200" width="auto" /><br><br>食記。阿牛牛肉湯 - 從早到晚都吃得到！ (http://microtravel.weebly.com/1/post/2013/04/11.html)]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v5Kt2uuTLnSa3Q3ftTArfxaCukCn5X6vHA8bAVHogkZWsyCP-kdWO0jfkowN-PNAwqQfT--r1tSEk9T_d-5uyXGoZ2Od7ziHH-J_V5eFJ9OK0QXJWeaOCiII_HfvSmZHcg</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.230271,22.998936,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>小東路無名乾麵</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v5ixJvaymx1BgoEpv2OBrj87MKIdI5NUQkEvXsBhywosxxNW9szY8tMe4iWi7c5BpO-rSx_fKFQqG_0Mm2MILavqWiuZPrrG0L9j8kV1_qiC3mFG3ZVycjVU3BAo8KS9E04aPg5EQQ3" height="200" width="auto" /><br><br>食記。小東路無名乾麵 - 無招牌的高人氣麵店 @ 台南 (http://microtravel.weebly.com/1/post/2013/06/19.html)]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v5ixJvaymx1BgoEpv2OBrj87MKIdI5NUQkEvXsBhywosxxNW9szY8tMe4iWi7c5BpO-rSx_fKFQqG_0Mm2MILavqWiuZPrrG0L9j8kV1_qiC3mFG3ZVycjVU3BAo8KS9E04aPg5EQQ3</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.230773,22.999098,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>卑南胡同燒烤</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v6P-97USgix-VSlsr9S2IOHIpygrN2KMSnehW6iBnaU3fArD3jd1vmq9wCTqw5TMhWkKoXdkQdbsNwrBs3fhdskAHgl1pUVhGXcYrdMVvHEUDKkF7yhoYKq7DWAIfm75Eq0gaafhm6ilQ" height="200" width="auto" /><br><br>食記。卑南胡同燒烤 - 10元起平價燒烤 @ 台南 (http://microtravel.weebly.com/1/post/2013/07/-10.html)]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v6P-97USgix-VSlsr9S2IOHIpygrN2KMSnehW6iBnaU3fArD3jd1vmq9wCTqw5TMhWkKoXdkQdbsNwrBs3fhdskAHgl1pUVhGXcYrdMVvHEUDKkF7yhoYKq7DWAIfm75Eq0gaafhm6ilQ</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.226734,23.000065,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>許家芋粿</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v6pyW5xNIK4hTjYV2tgGVipVN2GmbS8r8nNL270OMQr9x1DwVkYKMGh-TtG4MtFMSD5nxmVdlZoND4EcFwLvtKK9eWly2p6G6DOeJQ1FemdSo1b2tAVy8OnC7f2ehWkjw" height="200" width="auto" /><br><br>食記。國華街許家芋粿，路經蜷尾家、看西街教會 @ 台南 (http://microtravel.weebly.com/1/post/2013/07/21.html)]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v6pyW5xNIK4hTjYV2tgGVipVN2GmbS8r8nNL270OMQr9x1DwVkYKMGh-TtG4MtFMSD5nxmVdlZoND4EcFwLvtKK9eWly2p6G6DOeJQ1FemdSo1b2tAVy8OnC7f2ehWkjw</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.19755,22.993278,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>東城麵家</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v7pQUDHkf7h97jSH5mXWuapmfOS5cXN8KIEU6NZ6n6Udq7GVTZRGxKH2V-vj6qbMHqcFGywfaQeXzOKHyOyMXy4dvRtb01EA_YqZyDg6ivkbZr6ktfQaEEFePgaeM_V7Rfy4VfGglkF" height="200" width="auto" /><br><br>食記。東城麵家 - 披上新潮外衣的傳統麵店 @ 台南 (http://microtravel.weebly.com/1/post/2014/05/29.html)]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v7pQUDHkf7h97jSH5mXWuapmfOS5cXN8KIEU6NZ6n6Udq7GVTZRGxKH2V-vj6qbMHqcFGywfaQeXzOKHyOyMXy4dvRtb01EA_YqZyDg6ivkbZr6ktfQaEEFePgaeM_V7Rfy4VfGglkF</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.20461,22.994737,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>芳鄰小館</name>
+        <description><![CDATA[食記。芳鄰小館 - 平價麵食與韓式料理 試吃<br>http://microtravel.weebly.com/blog/neighborpei]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <Point>
+          <coordinates>
+            120.1695413,22.9900961,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>成大光復校區門口(光口)</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v6ZxMfTv8NeQBR7I-8zpZUKA91iHKb2lXcC3CXZCQm66hPX1Y6vk7ExZQDBrvOj3Ck1ZTUPrS-RZphIGkWxfJjAVVmZsnAuicrLHg2FzQs8uGAWyfrdlFbsGrZ9zJw8w20PbHk" height="200" width="auto" /><br><br>]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v6ZxMfTv8NeQBR7I-8zpZUKA91iHKb2lXcC3CXZCQm66hPX1Y6vk7ExZQDBrvOj3Ck1ZTUPrS-RZphIGkWxfJjAVVmZsnAuicrLHg2FzQs8uGAWyfrdlFbsGrZ9zJw8w20PbHk</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.216672,22.996452,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>育樂街</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v42hXnwzr6z9ZIrxBf-Xl88gFmB_BLi4XchRU6yxX9G4UxL-62awm1K_jmtN0ByX7FHL3x_htL68TzesTwBh1n0WY2Aq_YfHRZaD-2OOLTSG7aDZx5vR8vqaZ34fayHJ9RK7ZB5" height="200" width="auto" /><br><br>]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v42hXnwzr6z9ZIrxBf-Xl88gFmB_BLi4XchRU6yxX9G4UxL-62awm1K_jmtN0ByX7FHL3x_htL68TzesTwBh1n0WY2Aq_YfHRZaD-2OOLTSG7aDZx5vR8vqaZ34fayHJ9RK7ZB5</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.217445,22.995494,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>台南大學</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v4OxFGsL02stP9dTwsUf_8ms69Dm-o_Ry4uWSLb-XHZYn19m96z82ywTuYQ-lx6XTduYfQTpnv-YvpwzIs3ewhv-4SQfYTlC6aqDOLZKrkERBxMINKg-vITo9MWBxMgsxk66DeR" height="200" width="auto" /><br><br>]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v4OxFGsL02stP9dTwsUf_8ms69Dm-o_Ry4uWSLb-XHZYn19m96z82ywTuYQ-lx6XTduYfQTpnv-YvpwzIs3ewhv-4SQfYTlC6aqDOLZKrkERBxMINKg-vITo9MWBxMgsxk66DeR</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.208244,22.985142,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>今日戲院</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v6enCHYoXXxJ6aZaQD3nSrenk3o0p0tIMIfoBmTOZ_sSk9Y8_fSWUMHwDVrzkgu23vr7RpEZwWS6z1Yr1858B0s0tPxmXmKU9PzwFEWScPPcLXRJlojjYtuOA_q_DR_37BAoemc" height="200" width="auto" /><br><br>]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v6enCHYoXXxJ6aZaQD3nSrenk3o0p0tIMIfoBmTOZ_sSk9Y8_fSWUMHwDVrzkgu23vr7RpEZwWS6z1Yr1858B0s0tPxmXmKU9PzwFEWScPPcLXRJlojjYtuOA_q_DR_37BAoemc</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.19703,22.992995,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>全美戲院</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v63sc90bLR0EyvXpk1UJoJ13S5iNskOCbhPvLC-tFTU0Kke08G_ViWLV4Y7_KqvL_fwTMOcTMPXLjRsqIri1ev4Q9IuaJd8KW7SbdxuNqHEyAgK5W4rGZW3Rhe93IPHC7FLlEg_" height="200" width="auto" /><br><br>]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v63sc90bLR0EyvXpk1UJoJ13S5iNskOCbhPvLC-tFTU0Kke08G_ViWLV4Y7_KqvL_fwTMOcTMPXLjRsqIri1ev4Q9IuaJd8KW7SbdxuNqHEyAgK5W4rGZW3Rhe93IPHC7FLlEg_</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.201636,22.995244,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>夕遊出張所</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v4oagb92ectJpyEH1_K3UvF18q_NZ_Ap4UOsUVgIve2V2HAzHpdIbhusnWdnNU5UClgjzPCM4Ar5MBvflh9hH3k3h2_2mGTgVtH8i_FYUw8CcUuRI821Z3_U0oBh_KHtgULct0" height="200" width="auto" /><br><br>]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v4oagb92ectJpyEH1_K3UvF18q_NZ_Ap4UOsUVgIve2V2HAzHpdIbhusnWdnNU5UClgjzPCM4Ar5MBvflh9hH3k3h2_2mGTgVtH8i_FYUw8CcUuRI821Z3_U0oBh_KHtgULct0</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.156563,23.002519,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>國立臺灣歷史博物館</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v5-PGB9SftZtxc6PVFwdhX62-kkztZZNSJfsQHaahE5wkKEJL6VsuzvQ5q89fhlYIEJwZ_SYFnTDc83lcydiyRp6TNWCiBdj4CmJ5oBkxeAq_-x9iBGoexx2EaMcDAKp6ugzg8" height="200" width="auto" /><br><br>]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v5-PGB9SftZtxc6PVFwdhX62-kkztZZNSJfsQHaahE5wkKEJL6VsuzvQ5q89fhlYIEJwZ_SYFnTDc83lcydiyRp6TNWCiBdj4CmJ5oBkxeAq_-x9iBGoexx2EaMcDAKp6ugzg8</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.235319,23.059201,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>安平古堡</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v7M_hjbYEm3J9vPFMFQ8kMteHa1lv1hVjhwO7ZmSiBFysm7ouJpP2jfIPe3Bus4J-jHtr3N0K548Nc-r3pnymDk7MaU3pyiUlJigk1V6jr_V7ztoJu4CI0cvuMMtOUcB12t6Ns" height="200" width="auto" /><br><br>]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v7M_hjbYEm3J9vPFMFQ8kMteHa1lv1hVjhwO7ZmSiBFysm7ouJpP2jfIPe3Bus4J-jHtr3N0K548Nc-r3pnymDk7MaU3pyiUlJigk1V6jr_V7ztoJu4CI0cvuMMtOUcB12t6Ns</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.160906,23.00155,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>台南愛國婦人會館</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v5EOUrlMvldmBu-u4uPrkE_1Uc4dniVRhelwxsLANk0o-vmwQLMlr-IDo9ZyfEwcaa96kEeqhNADBJNnfjxoDslaTaN9bV9Q3esmerf1C0jLzGA2y5YNnvuC-lNYmEfev9IiMJ0" height="200" width="auto" /><br><br>]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v5EOUrlMvldmBu-u4uPrkE_1Uc4dniVRhelwxsLANk0o-vmwQLMlr-IDo9ZyfEwcaa96kEeqhNADBJNnfjxoDslaTaN9bV9Q3esmerf1C0jLzGA2y5YNnvuC-lNYmEfev9IiMJ0</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.204298,22.989066,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>臺南市海安路藝術街</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v6xdZ45bJoj5HQpTLa-b0a7JNDrqRxGi678yn9HsRbgRYy6F0nxbO5hN624EneLUNVvvPKCULQ4_ArFwHuYswUUInUta0MGO0ro5V9AsrZw98D_3d6SkGCX86zbUOO60OfYVZXZ" height="200" width="auto" /><br><br>]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v6xdZ45bJoj5HQpTLa-b0a7JNDrqRxGi678yn9HsRbgRYy6F0nxbO5hN624EneLUNVvvPKCULQ4_ArFwHuYswUUInUta0MGO0ro5V9AsrZw98D_3d6SkGCX86zbUOO60OfYVZXZ</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.19717,22.997302,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>新光三越台南西門店</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v5baoD9nTXwpcOy3g1dvCPHkmFuwfn1RbdB6XpV7OwLpWFE_pEfDJffT6ff0xK2SxUl1nbb7yKFCws077PLZ0ie4v70d9KUTcwf1_fBCDKSYkefIQ81cT2eQ640ROV_B42Fwg" height="200" width="auto" /><br><br>遊記。熱鬧滾滾的新光三越 小西門、大開幕 @ 台南 (http://microtravel.weebly.com/1/post/2013/12/skm.html)]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v5baoD9nTXwpcOy3g1dvCPHkmFuwfn1RbdB6XpV7OwLpWFE_pEfDJffT6ff0xK2SxUl1nbb7yKFCws077PLZ0ie4v70d9KUTcwf1_fBCDKSYkefIQ81cT2eQ640ROV_B42Fwg</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.197865,22.98695,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>國華街、正興街</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v6NaM81tPFbUWVDEGPkCvarRAHgdZdPxKx2dCdO2K1mS6KITr9OjBiHrbu-HQJzeMKvahP3n3mr9bJK7W1AJMOWe_7gPPbPgilSjx8VsLjOC1h5_1-2Y0BKwiM1rR3HdVmJhf3j" height="200" width="auto" /><br><br>]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v6NaM81tPFbUWVDEGPkCvarRAHgdZdPxKx2dCdO2K1mS6KITr9OjBiHrbu-HQJzeMKvahP3n3mr9bJK7W1AJMOWe_7gPPbPgilSjx8VsLjOC1h5_1-2Y0BKwiM1rR3HdVmJhf3j</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.197684,22.994273,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>國立台灣文學館</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v4xF1eFyAL8KNqEWP9pJ9xbunUDPAXSkwKnqcYgfW9TwCppM1u3OVj1QLrqQLHRgbt66ZvRfwrq_eXRGWNhXCnihNjxcbusjvYGBEK8mDhEuk3XkfdJaq84TYLfEI2EVwZ3VsM" height="200" width="auto" /><br><br>]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v4xF1eFyAL8KNqEWP9pJ9xbunUDPAXSkwKnqcYgfW9TwCppM1u3OVj1QLrqQLHRgbt66ZvRfwrq_eXRGWNhXCnihNjxcbusjvYGBEK8mDhEuk3XkfdJaq84TYLfEI2EVwZ3VsM</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.204656,22.991721,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>湯德章紀念公園</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v5GIiO8L3g0qtKXBkVQofdqSlNJtdea2LZuPzAcXZeLZvGRdFuqNdStY3u4GBR_l3kcKCBdO-kjK4122Uw5qRXiEDGhWDgbKVvw-1T4rIuCvkiLWQx9B7RnkLjtzeozsYKVnc8" height="200" width="auto" /><br><br>民生綠園]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v5GIiO8L3g0qtKXBkVQofdqSlNJtdea2LZuPzAcXZeLZvGRdFuqNdStY3u4GBR_l3kcKCBdO-kjK4122Uw5qRXiEDGhWDgbKVvw-1T4rIuCvkiLWQx9B7RnkLjtzeozsYKVnc8</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.205019,22.992609,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>成大榕園</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v6yXYXKQKdnfzlwz4ECemgIxYGJ6_j8yu4ueBeAQDay1J_4a1-xXl3sX5S_EZpy8-S1bnt-CdsPRmj4bA3qmXA5rqZPOXBLc7lRdoPu-zI7BnnsTBuH38FXBsKzQsEWuc0t0hg" height="200" width="auto" /><br><br>]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v6yXYXKQKdnfzlwz4ECemgIxYGJ6_j8yu4ueBeAQDay1J_4a1-xXl3sX5S_EZpy8-S1bnt-CdsPRmj4bA3qmXA5rqZPOXBLc7lRdoPu-zI7BnnsTBuH38FXBsKzQsEWuc0t0hg</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.21619,23.000343,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>成功大學大成館</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v46buQdi6mlTpxhwieQzoe1sjR0oD7CI0aSR5aB6im-uj-A9Sl3FFiauq5ulkMoUel7RjnfP9GNMZKBwEqSMotY3ioGkd9yELPWBFzYVukTQ-6VhjEnVWkesbWEaGKEGigLaL0" height="200" width="auto" /><br><br>工設系館]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v46buQdi6mlTpxhwieQzoe1sjR0oD7CI0aSR5aB6im-uj-A9Sl3FFiauq5ulkMoUel7RjnfP9GNMZKBwEqSMotY3ioGkd9yELPWBFzYVukTQ-6VhjEnVWkesbWEaGKEGigLaL0</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.2159,22.999726,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>萬昌街、衛民街</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v4x5NawshOCu6FggmrlrzAGKfQhIZ0_R1kZaFIvaK6hZVeQUBjtTUDc1RmxcYAAVuu7ne4Yx6KVSNHOGb9J7zm6StvbCMDK_kMT9nUCNiRSQ4lDY8bzCmH36e_NURv8mvix0Ek" height="200" width="auto" /><br><br>]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v4x5NawshOCu6FggmrlrzAGKfQhIZ0_R1kZaFIvaK6hZVeQUBjtTUDc1RmxcYAAVuu7ne4Yx6KVSNHOGb9J7zm6StvbCMDK_kMT9nUCNiRSQ4lDY8bzCmH36e_NURv8mvix0Ek</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.210648,22.992901,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>新光三越中山店</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v7d8Re66FCDUlnKT0aTU0WimQP1KtjetYJN3qy97rdrozZ0bVbzkPvkU9-kfU_luY5EQQ5SMF0EM7sC4dVBod-KRD5Ygjby8tRhp0dCE86IfvL2LYDYUjw-cbIZS6blsu9_VbNa" height="200" width="auto" /><br><br>]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v7d8Re66FCDUlnKT0aTU0WimQP1KtjetYJN3qy97rdrozZ0bVbzkPvkU9-kfU_luY5EQQ5SMF0EM7sC4dVBod-KRD5Ygjby8tRhp0dCE86IfvL2LYDYUjw-cbIZS6blsu9_VbNa</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.209983,22.995657,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>台南火車站</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v51P63OjcY6OV3bD__NpJ__tXNcAcoFlKRW_Yy8XZYM5571CkaBD9tmeeuaeu4KSKmljUDduMAUCwtks3XMtyhRlqWflDFG6ZzdTkmia7yHtOYDYvwZpGLO0ULR4S9m6ZpnFPtb" height="200" width="auto" /><br><br>]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v51P63OjcY6OV3bD__NpJ__tXNcAcoFlKRW_Yy8XZYM5571CkaBD9tmeeuaeu4KSKmljUDduMAUCwtks3XMtyhRlqWflDFG6ZzdTkmia7yHtOYDYvwZpGLO0ULR4S9m6ZpnFPtb</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.212418,22.997203,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>黑面琵鷺生態展示館</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v6ktYLXjrydgm10UV1LfhtuQJB68Edszl2-A6xN1nnTZtqc6hB1LG8-T-rG7OsVObakngE4Lux5j819MEEL7dHKJb31NJELToqRDXi95T8xcPpWBhJ1ubzgXkoQ3g5YTe1AWywU" height="200" width="auto" /><br><br>]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v6ktYLXjrydgm10UV1LfhtuQJB68Edszl2-A6xN1nnTZtqc6hB1LG8-T-rG7OsVObakngE4Lux5j819MEEL7dHKJb31NJELToqRDXi95T8xcPpWBhJ1ubzgXkoQ3g5YTe1AWywU</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.062706,23.081392,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>北門遊客中心</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v4DpcUgZwO6Mac2OpifzX8WF6DRc7AVJXg9oKFa6ODVRuexkBCoJJAJ7gWCdmI1PSyQuFPj1WwyNNwvxuyQTYhivEjRg4xKn7AM0wSbipQySrp_-sN8ie0GpF6w8PVr6Sn-H3g" height="200" width="auto" /><br><br>]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v4DpcUgZwO6Mac2OpifzX8WF6DRc7AVJXg9oKFa6ODVRuexkBCoJJAJ7gWCdmI1PSyQuFPj1WwyNNwvxuyQTYhivEjRg4xKn7AM0wSbipQySrp_-sN8ie0GpF6w8PVr6Sn-H3g</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.124115,23.268759,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>錢來也雜貨店</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v4Y04EukE6n_9pgkbcq45L2MBbQtzvsJ8hxH7FY7c5kPfu7Vx-nGq0RUoJEQTT23alRl6Su1YaYfYniLoCf6SPg5uZkcUGUE0XBpobf4wWQaf3FIuM3UL894sco9EvsONV28DQB" height="200" width="auto" /><br><br>]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v4Y04EukE6n_9pgkbcq45L2MBbQtzvsJ8hxH7FY7c5kPfu7Vx-nGq0RUoJEQTT23alRl6Su1YaYfYniLoCf6SPg5uZkcUGUE0XBpobf4wWQaf3FIuM3UL894sco9EvsONV28DQB</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.124083,23.268156,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>台灣烏腳病醫療紀念館</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v7dz1ygQ6PsCDFZtMe-y2qptrP9z76KONrdMXHUj7h8dqr4-EieOhptIDYPIFQIBe84Fk8AjfuJg6v7A_TqvLO3Zi-e8N_1wk5eJdjHkUsBIVPr0zfr_ArYwFIuruadAlDvi6M" height="200" width="auto" /><br><br>]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v7dz1ygQ6PsCDFZtMe-y2qptrP9z76KONrdMXHUj7h8dqr4-EieOhptIDYPIFQIBe84Fk8AjfuJg6v7A_TqvLO3Zi-e8N_1wk5eJdjHkUsBIVPr0zfr_ArYwFIuruadAlDvi6M</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.123761,23.269552,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>井仔腳瓦盤鹽田</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v4yUtiz1kfdUngPWAm2TpIG5NwXsPe3xTtPBzG0xqNgDRXhaHYGnFgmA9-gRefbFZ2eZlKpc71aoRjVeTueFLoHg4IiHhTlPvXoGnRendBSwDZrTdx7eQoh9e8b2t5nHei0e-nu" height="200" width="auto" /><br><br>]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v4yUtiz1kfdUngPWAm2TpIG5NwXsPe3xTtPBzG0xqNgDRXhaHYGnFgmA9-gRefbFZ2eZlKpc71aoRjVeTueFLoHg4IiHhTlPvXoGnRendBSwDZrTdx7eQoh9e8b2t5nHei0e-nu</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.108204,23.259169,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>神農街</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v7FN2M3fXOvhwpP6NT8YHKyIRJB5cKKlfJ22WLLnVmLJNM_oKxKWoMGAu3UJfMl-tnOZvdXTOTy6CXpE0SWqvCEzNI9ZLl_wUXwDRqEkUXe33BQOKYGC-xwvD2Y3tN98QmwpyIb" height="200" width="auto" /><br><br>]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v7FN2M3fXOvhwpP6NT8YHKyIRJB5cKKlfJ22WLLnVmLJNM_oKxKWoMGAu3UJfMl-tnOZvdXTOTy6CXpE0SWqvCEzNI9ZLl_wUXwDRqEkUXe33BQOKYGC-xwvD2Y3tN98QmwpyIb</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.196546,22.997567,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>台南大遠百威秀影城</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v7jquIMkTWt0UAAZxK9ZFm28P6oyVrT-dPg_jzPn3MjXJKhs4iofCQ34WhJqb14nfW0_ASScWz8WTrB0NwS_BiXFQ-tduHJbbMWW7J4sYi00ap8t8E-D-4p1uqHUYHhSj52BQ" height="200" width="auto" /><br><br>]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v7jquIMkTWt0UAAZxK9ZFm28P6oyVrT-dPg_jzPn3MjXJKhs4iofCQ34WhJqb14nfW0_ASScWz8WTrB0NwS_BiXFQ-tduHJbbMWW7J4sYi00ap8t8E-D-4p1uqHUYHhSj52BQ</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.206108,22.995499,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>赤崁樓</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v4Bm2Hko1Y3tK72MQNypZ9WJrJLYbyg3Vd_U2dXjLuYnzYEUiTvvkicMhjrbblCW5EEcWupETxUNAR4234T0eaSPEy9ICEwG-fq63X0uQijVnUvtaGr6vMe-NiUskOKpO2cxQ" height="200" width="auto" /><br><br>]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v4Bm2Hko1Y3tK72MQNypZ9WJrJLYbyg3Vd_U2dXjLuYnzYEUiTvvkicMhjrbblCW5EEcWupETxUNAR4234T0eaSPEy9ICEwG-fq63X0uQijVnUvtaGr6vMe-NiUskOKpO2cxQ</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.202215,22.997108,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>台南市立圖書館裕文分館</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v4iA8PJO1ltpkWl-IMCAVSV2Ey9ASr-ZIDb1Dm4k4RfpgEV5t4nVp42tEl0MiEzWIhHSdycRPRys0tgvdAKLmbjuAB1-2hTmlBjwhbbXNQ-S_SBNSPJlQZfgEcL-IppJvkubkGc" height="200" width="auto" /><br><br>]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v4iA8PJO1ltpkWl-IMCAVSV2Ey9ASr-ZIDb1Dm4k4RfpgEV5t4nVp42tEl0MiEzWIhHSdycRPRys0tgvdAKLmbjuAB1-2hTmlBjwhbbXNQ-S_SBNSPJlQZfgEcL-IppJvkubkGc</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.245131,22.982219,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>府中街</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v4XILW90c2CfhDry67shPgPB-b_dpqNQ2EdT5GJ4KWTn7MDbGSY3xUMnPOxdEhxtXcLhYQHS3BibVl34a5nG1O0zSHbc9svPgKtG227-9X6BQ1JTr4s3dOC8ESJIPDVx0f_Ev4" height="200" width="auto" /><br><br>]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v4XILW90c2CfhDry67shPgPB-b_dpqNQ2EdT5GJ4KWTn7MDbGSY3xUMnPOxdEhxtXcLhYQHS3BibVl34a5nG1O0zSHbc9svPgKtG227-9X6BQ1JTr4s3dOC8ESJIPDVx0f_Ev4</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.206776,22.990287,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>南站(南台南站)</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v4ui-Zq6b56U8y003kWlPEE5MBaxf7dDtlkINJRCk4UZVXwWp50VRmJoAZuQh9cYCVexMztlLkeX6N1d8GHNzSkTgaSkS65Rdxz4lJNm-mbvZu57Re6guE3-si3OnN4iPxOPg" height="200" width="auto" /><br><br>]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v4ui-Zq6b56U8y003kWlPEE5MBaxf7dDtlkINJRCk4UZVXwWp50VRmJoAZuQh9cYCVexMztlLkeX6N1d8GHNzSkTgaSkS65Rdxz4lJNm-mbvZu57Re6guE3-si3OnN4iPxOPg</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.217003,22.967821,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>台南孔廟</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v7uuMRmTcXKTLIcSGsUB_G7YlX6Pr_zwiM7ToZOT-XHzKEWb1ive-YpyGiBSk3h5YZkJIfiabGAeLsYPz-t2oNftCNcQQ_BsNRsbnXdRN6ENLQYwXBe3WncE9bS" height="200" width="auto" /><br><br>]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v7uuMRmTcXKTLIcSGsUB_G7YlX6Pr_zwiM7ToZOT-XHzKEWb1ive-YpyGiBSk3h5YZkJIfiabGAeLsYPz-t2oNftCNcQQ_BsNRsbnXdRN6ENLQYwXBe3WncE9bS</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.204281,22.990546,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>胭脂巷</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v4E3JFl4ztkDozcLaZWudeuv9g1wxw4396kNskljlywm0aCBhTNucy2DODMjhdd5eh8q1YikhFBpwxghN1hAZ3Szm5kSKGQerpp-vXnHrQgjeiT7MK29NB9zv1eLg" height="200" width="auto" /><br><br>遊記。胭脂巷 - 安平老街裡的花草小巷 (http://microtravel.weebly.com/1/post/2013/03/8.html)]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v4E3JFl4ztkDozcLaZWudeuv9g1wxw4396kNskljlywm0aCBhTNucy2DODMjhdd5eh8q1YikhFBpwxghN1hAZ3Szm5kSKGQerpp-vXnHrQgjeiT7MK29NB9zv1eLg</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.162305,23.001417,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>看西街教會</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v5B89oxGaQg9G4M2XTQen6YD7Q2hKWV_qp2XbHvKoWcuVAtkqBAMK0Aey2tTUicFgKeDYpKFbT7Mw3uRch1f77PTL2mUqCQJGj016ptTohJKgMikJ8qFrl39lPUuzV15Q" height="200" width="auto" /><br><br>食記。國華街許家芋粿，路經蜷尾家、看西街教會 @ 台南 (http://microtravel.weebly.com/1/post/2013/07/21.html)]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v5B89oxGaQg9G4M2XTQen6YD7Q2hKWV_qp2XbHvKoWcuVAtkqBAMK0Aey2tTUicFgKeDYpKFbT7Mw3uRch1f77PTL2mUqCQJGj016ptTohJKgMikJ8qFrl39lPUuzV15Q</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.198342,22.996083,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>台南文化創意產業園區</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v7a2ArR29lWPSZ6uGXs1wzX4f5XyeUtNAh7MYj1aupPSuR3APD1_HczaSqgudPCuD1HVsLXSYINZT94eH9pJE7hXAX0JZHNG0uAZVij0UiJDbdi7nfgoCBkCdOB7sjsbynIgaG6JRXN3A" height="200" width="auto" /><br><br>遊記。火車站旁的文化創意產業園區 故宮特展 @ 台南 (http://microtravel.weebly.com/1/post/2013/10/27.html)]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v7a2ArR29lWPSZ6uGXs1wzX4f5XyeUtNAh7MYj1aupPSuR3APD1_HczaSqgudPCuD1HVsLXSYINZT94eH9pJE7hXAX0JZHNG0uAZVij0UiJDbdi7nfgoCBkCdOB7sjsbynIgaG6JRXN3A</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.212335,22.997943,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>龍貓小巴</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v6PbsSClmRML7t7zwJS8bbU4sV7Mqcg_FyYobCymtOB1iwqo_rVaNt3fj7XKYAQNJfgMSyj9SHY730dTEXxd6MWBB_T9NXQivM76nOZTOp_OtIacTm1n_dJGk-blItsZ5wjb4pZN1-SOQ" height="200" width="auto" /><br><br>遊記。龍貓小巴 - 與龍貓公車相約安平運河畔 @ 台南 (http://microtravel.weebly.com/1/post/2014/01/totoro-bus.html)]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v6PbsSClmRML7t7zwJS8bbU4sV7Mqcg_FyYobCymtOB1iwqo_rVaNt3fj7XKYAQNJfgMSyj9SHY730dTEXxd6MWBB_T9NXQivM76nOZTOp_OtIacTm1n_dJGk-blItsZ5wjb4pZN1-SOQ</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.16392,22.998527,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>月津港舊址</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v5JYrhl6kkq_ZFJS_EdTObKKSikCGW53a0WJAu--2w3VPnugQFmiEjKMvumeu_yzcbiPvLqp84KBkgEbVN291nSZYy4VJZsBVdq-j0yl3nMSY8o_NDL8l75uUYu7yVo3nNqx5dbSUSZRQ" height="200" width="auto" /><br><br>遊記。2014鹽水月津港燈節 夢幻水上燈會(含交通路線)  @ 台南 (http://microtravel.weebly.com/1/post/2014/02/2014.html)]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v5JYrhl6kkq_ZFJS_EdTObKKSikCGW53a0WJAu--2w3VPnugQFmiEjKMvumeu_yzcbiPvLqp84KBkgEbVN291nSZYy4VJZsBVdq-j0yl3nMSY8o_NDL8l75uUYu7yVo3nNqx5dbSUSZRQ</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.266781,23.317075,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>台南棒球場</name>
+        <description>大宇人小雨宙插畫牆：http://microtravel.weebly.com/blog/raininguniverse</description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <Point>
+          <coordinates>
+            120.205762,22.9808781,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>321巷藝術聚落</name>
+        <styleUrl>#icon-503-DB4436-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            120.208972,23.004342,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>丁種官舍書香種子</name>
+        <styleUrl>#icon-503-DB4436-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            120.2199139,22.9849393,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>新美街藝術彩繪牆面</name>
+        <styleUrl>#icon-503-DB4436-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            120.2006531,22.9970284,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>四草綠色隧道</name>
+        <styleUrl>#icon-503-DB4436-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            120.136141,23.0196341,0
+          </coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>其他地區</name>
+      <Placemark>
+        <name>[高雄鳳山] 有。咖啡</name>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v6L9hOTCnSTmTpKUGfxt5fa6dgI49oG9qSjq8A89HSYpqQTBAOXwwf9Dfa6Ggz33EKgSuzeAtdgktnRErF54sfTFFKhvq6Vx0nDcTP4-SpsYD9QVkJKICVHVQyv3uIpbhAWTllCEEOOAVZ9khJHSSobVijoaOfK" height="200" width="auto" /><br><br>食記。有咖啡 - 鄰近大東文藝中心的文青咖啡館 ＠ 高雄 (http://microtravel.weebly.com/blog/rruyodelicafe)]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v6L9hOTCnSTmTpKUGfxt5fa6dgI49oG9qSjq8A89HSYpqQTBAOXwwf9Dfa6Ggz33EKgSuzeAtdgktnRErF54sfTFFKhvq6Vx0nDcTP4-SpsYD9QVkJKICVHVQyv3uIpbhAWTllCEEOOAVZ9khJHSSobVijoaOfK</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            120.358172,22.625634,0
+          </coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
+  </Document>
+</kml>

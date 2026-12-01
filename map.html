@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>地圖 Map - 台南。微旅行</title>
+<style>
+:root{color-scheme:light;--bg:#f4f2ec;--card:#fff;--ink:#333;--muted:#8a877d;--line:#e6e2d6;--accent:#5e9c16;--accent-soft:#eef6e2;--hl:#fffbe8}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.85 -apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC","Microsoft JhengHei",sans-serif}
+a{color:var(--accent)}
+.site{max-width:860px;margin:0 auto;padding:22px 16px 8px;display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap}
+.site .name{font-size:22px;font-weight:700;letter-spacing:.08em;color:var(--ink);text-decoration:none}
+.site nav a{margin-left:14px;font-size:14px;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto 40px;padding:0 16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:28px 32px}
+@media (max-width:600px){.card{padding:20px 16px}}
+h1.title{font-size:26px;line-height:1.45;margin:0 0 6px}
+.meta{color:var(--muted);font-size:14px;margin-bottom:22px}
+.chip{display:inline-block;background:var(--accent-soft);color:var(--accent);border-radius:999px;padding:0 10px;font-size:12.5px;margin-left:6px;line-height:22px}
+.content{overflow-wrap:anywhere}
+.content img{max-width:100%!important;height:auto!important}
+.content iframe{max-width:100%}
+.content iframe.video{width:100%;aspect-ratio:16/9;height:auto}
+.content iframe.map{width:100%;max-width:640px;height:360px;border:1px solid var(--line);border-radius:6px}
+.content .wsite-image{margin:10px 0}
+.content .wsite-image a{display:inline-block}
+.content .paragraph{margin:12px 0}
+.content .wsite-multicol-table{width:100%;border-collapse:collapse;table-layout:fixed}
+.content .wsite-multicol-col{vertical-align:top;padding:0 6px}
+@media (max-width:600px){.content .wsite-multicol-table,.content .wsite-multicol-tbody,.content .wsite-multicol-tr,.content .wsite-multicol-col{display:block;width:100%!important;padding:0}}
+.content hr.styled-hr{border:0;border-top:1px solid var(--line);margin:18px 0}
+.content table{max-width:100%}
+.content .gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:14px;margin:16px 0;clear:both}
+.content .gallery figure{margin:0}
+.content .gallery img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:6px;display:block}
+.content .gallery figcaption{font-size:13px;line-height:1.55;color:var(--muted);margin-top:6px}
+.content font[size="3"]{font-size:16px}
+.content font[size="4"]{font-size:19px}
+.content font[size="2"]{font-size:14px}
+.content font[color]{}
+section.comments{margin-top:28px}
+section.comments h2{font-size:19px;margin:0 0 4px}
+.cnote{color:var(--muted);font-size:13.5px;margin:0 0 14px}
+.cmt{border-top:1px solid var(--line);padding:12px 0}
+.cmt.reply{margin-left:28px}
+.cmt.owner{background:var(--hl);border-radius:6px;padding:12px}
+.cmt .who{font-weight:700}
+.cmt .when{color:var(--muted);font-size:13px;margin-left:8px}
+.cmt .body{overflow-wrap:anywhere}
+.cmt .body p{margin:6px 0}
+.oldver{margin-top:26px;border:1px dashed var(--line);border-radius:8px;padding:10px 16px;background:var(--bg)}
+.oldver summary{cursor:pointer;color:var(--muted);font-size:14.5px}
+.oldver[open] summary{margin-bottom:8px}
+.pn{display:flex;justify-content:space-between;gap:12px;margin-top:22px;font-size:14.5px}
+.pn a{text-decoration:none;max-width:48%}
+.src{margin-top:26px;color:var(--muted);font-size:12.5px;line-height:1.7;border-top:1px dashed var(--line);padding-top:12px}
+.src a{color:var(--muted)}
+.idx-intro{display:flex;gap:22px;align-items:flex-start;flex-wrap:wrap}
+.idx-intro .about{flex:1 1 320px}
+.idx-intro .avatar{width:180px;height:180px;object-fit:cover;border-radius:10px;flex:none}
+.banner{width:100%;aspect-ratio:940/400;max-height:300px;object-fit:cover;border-radius:10px;margin:0 0 16px;display:block}
+.banners{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}.banners img{height:60px;width:auto;border-radius:4px}
+.stats{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0 0}
+.stat{background:var(--accent-soft);border-radius:8px;padding:8px 14px;font-size:13px;color:var(--muted)}
+.stat b{display:block;font-size:20px;color:var(--ink)}
+.filters{margin:22px 0 6px;display:flex;flex-wrap:wrap;gap:8px}
+.filters button{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:4px 14px;font-size:14px;cursor:pointer}
+.filters button.on{background:var(--accent);border-color:var(--accent);color:#fff}
+h2.year{font-size:18px;margin:26px 0 10px;color:var(--muted)}
+.list{display:grid;gap:12px}
+.item{display:flex;gap:14px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px;text-decoration:none;color:var(--ink)}
+.item:hover{border-color:var(--accent)}
+.item img{width:120px;height:90px;object-fit:cover;border-radius:6px;flex:none;background:var(--line)}
+.item .t{font-weight:700;line-height:1.5}
+.item .d{color:var(--muted);font-size:13px}
+.item .x{color:var(--muted);font-size:13.5px;line-height:1.6;margin-top:4px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+@media (max-width:520px){.item img{width:84px;height:84px}}
+table.rep{width:100%;border-collapse:collapse;font-size:13.5px}
+table.rep th,table.rep td{border-bottom:1px solid var(--line);padding:6px 6px;text-align:left;vertical-align:top}
+.ok{color:var(--accent)} .warn{color:#c07a00}
+</style></head>
+<body>
+<header class="site"><a class="name" href="./">台南。微旅行</a><nav><a href="./">全部文章</a><a href="map.html">地圖</a><a href="photo.html">相簿</a><a href="blog/1">關於</a><a href="about-this-archive.html">關於這個備份</a></nav></header>
+<main class="wrap"><article class="card"><h1 class="title">地圖 Map</h1><div class="src" style="margin:0 0 18px;border:0;padding:0">這張「台南。微旅行」Google 我的地圖目前仍在線上：<a href="https://www.google.com/maps/d/viewer?mid=1lDE3s-pJuqKrnlSbE_jksSvSA5c" target="_blank" rel="noopener">在 Google 地圖開啟</a>。地圖上 172 個地點的名稱與座標也已匯出成 <a href="map-data/microtravel.kml">KML 檔</a>（可匯入 Google 我的地圖或 Google Earth），但 Google 轉換新版地圖時把旗子顏色統一成紅色了，原本的顏色分類請參考本頁下方的清單。</div><div class="content">
+<div class="paragraph" style="text-align:center;"><font><font size="3"><font><font>各種花色的小旗子，散落在地圖上，依照你想要的分類，去找出台南好吃好玩的地方！</font></font></font></font><br/></div>
+<div><div class="wsite-multicol"><div class="wsite-multicol-table-wrap" style="margin:0 -10px;">
+<table class="wsite-multicol-table">
+<tbody class="wsite-multicol-tbody">
+<tr class="wsite-multicol-tr">
+<td class="wsite-multicol-col" style="width:19.504132231405%; padding:0 10px;">
+<div><div class="wsite-image wsite-image-border-none" style="padding-top:10px;padding-bottom:10px;margin-left:0;margin-right:0;text-align:center">
+<a>
+<img alt="" loading="lazy" src="uploads/1/6/3/3/16337666/3806157_orig.png" style="width:100%;max-width:57px"/>
+</a>
+<div style="display:block;font-size:90%">早午餐，輕食，飲料</div>
+</div></div>
+</td> <td class="wsite-multicol-col" style="width:20.495867768595%; padding:0 10px;">
+<div><div class="wsite-image wsite-image-border-none" style="padding-top:10px;padding-bottom:10px;margin-left:0;margin-right:0;text-align:center">
+<a>
+<img alt="" loading="lazy" src="uploads/1/6/3/3/16337666/1006578_orig.png" style="width:100%;max-width:57px"/>
+</a>
+<div style="display:block;font-size:90%">下午茶，咖啡，輕食</div>
+</div></div>
+</td> <td class="wsite-multicol-col" style="width:20%; padding:0 10px;">
+<div><div class="wsite-image wsite-image-border-none" style="padding-top:10px;padding-bottom:10px;margin-left:0;margin-right:0;text-align:center">
+<a>
+<img alt="" loading="lazy" src="uploads/1/6/3/3/16337666/7565971_orig.png" style="width:100%;max-width:57px"/>
+</a>
+<div style="display:block;font-size:90%">各國料理，漢堡，餐廳</div>
+</div></div>
+</td> <td class="wsite-multicol-col" style="width:20%; padding:0 10px;">
+<div><div class="wsite-image wsite-image-border-none" style="padding-top:10px;padding-bottom:10px;margin-left:0;margin-right:0;text-align:center">
+<a>
+<img alt="" loading="lazy" src="uploads/1/6/3/3/16337666/1078410_orig.png" style="width:100%;max-width:57px"/>
+</a>
+<div style="display:block;font-size:90%">台南小吃，傳統美食</div>
+</div></div>
+</td> <td class="wsite-multicol-col" style="width:20%; padding:0 10px;">
+<div><div class="wsite-image wsite-image-border-none" style="padding-top:10px;padding-bottom:10px;margin-left:0;margin-right:0;text-align:center">
+<a>
+<img alt="" loading="lazy" src="uploads/1/6/3/3/16337666/7463103_orig.png" style="width:100%;max-width:57px"/>
+</a>
+<div style="display:block;font-size:90%">地標，古蹟，風景</div>
+</div></div>
+</td> </tr>
+</tbody>
+</table>
+</div></div></div>
+<div><div align="left" class="wcustomhtml" id="420136624879762873" style="width: 100%; overflow-y: hidden;"><iframe class="map" frameborder="0" height="600" loading="lazy" marginheight="0" marginwidth="0" scrolling="no" src="https://www.google.com/maps/d/embed?mid=1lDE3s-pJuqKrnlSbE_jksSvSA5c&amp;ll=22.991899,120.200043&amp;z=14" width="940"></iframe><br/>
+</div>
+</div>
+<div class="paragraph" style="text-align:center;"><font color="#ff6666" size="3"><span style="line-height: 28px;">歡迎分享本地圖:D</span></font><font color="#ff6666" size="3"><span style="line-height: 28px;"><br/></span></font></div>
+<div><div class="wsite-multicol"><div class="wsite-multicol-table-wrap" style="margin:0 -15px;">
+<table class="wsite-multicol-table">
+<tbody class="wsite-multicol-tbody">
+<tr class="wsite-multicol-tr">
+<td class="wsite-multicol-col" style="width:25%; padding:0 15px;">
+<div class="wsite-spacer" style="height:50px;"></div>
+</td> <td class="wsite-multicol-col" style="width:25%; padding:0 15px;">
+<div class="paragraph" style="text-align:center;">照片看不清楚？<br/>相簿頁面有詳細介紹。</div>
+<div style="text-align:center;"><div style="height: 10px; overflow: hidden;"></div>
+<a class="wsite-button wsite-button-small wsite-button-normal" href="photo.html">
+<span class="wsite-button-inner">Photo</span>
+</a>
+<div style="height: 10px; overflow: hidden;"></div></div>
+</td> <td class="wsite-multicol-col" style="width:25%; padding:0 15px;">
+<div class="paragraph" style="text-align:center;">地圖太小？<br/>請連結至<span style="text-align: center;">Google map。</span><br/></div>
+<div style="text-align:center;"><div style="height: 10px; overflow: hidden;"></div>
+<a class="wsite-button wsite-button-small wsite-button-normal" href="https://www.google.com/maps/d/viewer?mid=1lDE3s-pJuqKrnlSbE_jksSvSA5c&amp;ll=22.988817,120.200386" rel="noopener" target="_blank">
+<span class="wsite-button-inner">Google map</span>
+</a>
+<div style="height: 10px; overflow: hidden;"></div></div>
+</td> <td class="wsite-multicol-col" style="width:25%; padding:0 15px;">
+<div class="wsite-spacer" style="height:50px;"></div>
+</td> </tr>
+</tbody>
+</table>
+</div></div></div>
+<div><div align="left" class="wcustomhtml" id="627202510882795741" style="width: 100%; overflow-y: hidden;"><div id="fb-root"></div>
+
+<div class="fb-like" data-send="false" data-show-faces="true" data-width="500"></div></div>
+</div>
+<div><div align="left" class="wcustomhtml" id="576693075458480183" style="width: 100%; overflow-y: hidden;"><p align="center">
+
+
+
+
+</p></div>
+</div>
+<div><div style="height: 20px; overflow: hidden; width: 50%;"></div>
+<hr class="styled-hr" style="width:50%;"/>
+<div style="height: 20px; overflow: hidden; width: 50%;"></div></div>
+<h2 class="wsite-content-title" style="text-align:center;"><span style="line-height: 1.2;"><font color="#666666">旗子列表，店家連結</font></span><br/></h2>
+<div class="paragraph" style="text-align:center;display:block;"><font color="#ff6666"><font size="3"> 共計 </font><font size="5">167 </font><font size="3">支旗子。</font></font><br/><font size="3">2011.10 ~ 2015.3</font><br/><span style="font-size: small; line-height: 1.8;"><font color="#999999">以下僅列出台南部分，</font><a href="index.html" title=""><font color="#ff6666">紅色為[食記]連結</font></a><font color="#999999">，依照造訪時間排序，持續更新中。</font></span><br/><span style="font-size: small; line-height: 1.8;"><br/></span></div>
+<div><div class="wsite-multicol"><div class="wsite-multicol-table-wrap" style="margin:0 -15px;">
+<table class="wsite-multicol-table">
+<tbody class="wsite-multicol-tbody">
+<tr class="wsite-multicol-tr">
+<td class="wsite-multicol-col" style="width:20%; padding:0 15px;">
+<div><div class="wsite-image wsite-image-border-none" style="padding-top:10px;padding-bottom:10px;margin-left:0;margin-right:0;text-align:center">
+<a>
+<img alt="" loading="lazy" src="uploads/1/6/3/3/16337666/676152336_orig.png" style="width:100%;max-width:57px"/>
+</a>
+<div style="display:block;font-size:90%">早午餐，輕食，飲料</div>
+</div></div>
+<div class="paragraph" style="text-align:left;"><ul style=""><li><a href="http://www.facebook.com/pages/%E5%92%96%E8%87%AA%E7%94%B1%E8%B2%9D%E6%9E%9C/176176752490677" rel="noopener" style="line-height: 1.8;" target="_blank" title="">Katsu yo cafe 咖自由</a><br/></li><li><span style="line-height: 1.8;"><a href="http://www.facebook.com/pages/%E6%80%AA%E7%8D%B8%E8%8C%B6%E8%88%96/114661898630085?fref=ts" rel="noopener" target="_blank" title="">怪獸茶舖</a></span><br/></li><li><span style="line-height: 1.8;"><a href="http://www.facebook.com/my.beverage" rel="noopener" target="_blank" title="">my beverage賣飲料</a></span><br/></li><li><span style="line-height: 1.8;"><a href="http://www.facebook.com/pages/%E9%B9%BF%E8%A7%92%E6%9E%9D/233204880073241" rel="noopener" target="_blank" title="">鹿角枝咖啡</a></span><br/></li><li><span style="line-height: 1.8;">波哥台南誠品店</span><br/></li><li><span style="line-height: 1.8;"><a href="http://www.facebook.com/pages/%E9%9A%A8%E5%85%89%E5%91%BC%E5%90%B8/237782626536?fref=ts" rel="noopener" target="_blank" title="">隨光呼吸</a></span><br/></li><li><a href="http://www.facebook.com/pages/KINKS%E8%80%81%E6%88%BF%E5%AD%90WIRE%E7%A0%B4%E5%B1%8B/113663092012040" rel="noopener" style="" target="_blank" title="">Wire破屋</a><br/></li><li><span style="line-height: 1.8;"><a href="http://www.facebook.com/QuailQuiche?fref=ts" rel="noopener" target="_blank" title="">鵪鶉鹹派</a></span></li><li><span style="line-height: 1.8;"><a href="blog/domo-pann" title=""><font color="#ff6666">多麼胖Domo Pann</font></a></span></li><li><span style="line-height: 1.8;"><a href="http://www.facebook.com/dreamXdrift?fref=ts" rel="noopener" target="_blank" title="">南島夢遊</a></span><br/></li><li><span style="line-height: 1.8;"><a href="http://www.facebook.com/casamiacafe?fref=ts" rel="noopener" target="_blank" title="">卡加米亞咖啡</a></span><br/></li><li><span style="line-height: 1.8;">布朗趣Brunch</span><br/></li><li><span style="line-height: 1.8;"><a href="http://www.facebook.com/pages/%E9%80%97%E9%BB%9E%E5%92%96%E5%95%A1%E9%A4%A8/137561349634896?fref=ts" rel="noopener" target="_blank" title="">逗點咖啡</a></span><br/></li><li><span style="line-height: 1.8;"><a href="http://www.facebook.com/Ivyflowers.Lo?fref=ts" rel="noopener" target="_blank" title="">Ivy Flower生活家</a></span><br/></li><li><span style="line-height: 1.8;"><a href="http://www.facebook.com/thealleyno11?fref=ts" rel="noopener" target="_blank" title="">小巷裡的拾壹號</a></span><br/></li><li><span style="line-height: 1.8;"><a href="http://www.facebook.com/REINBO062151186?fref=ts" rel="noopener" target="_blank" title="">Reinbo!</a></span><br/></li><li><a href="http://masaloft.blogspot.tw/" rel="noopener" style="" target="_blank" title="">瑪莎羅芙</a><br/></li><li><span style="line-height: 1.8;"><a href="http://www.facebook.com/pages/PIANOPIANO/141154832635987" rel="noopener" target="_blank" title="">PIANO PIANO</a></span><br/></li><li><span style="line-height: 1.8;"><a href="http://www.facebook.com/ilovedoggie?ref=ts&amp;fref=ts" rel="noopener" target="_blank" title="">Doggie Doggie</a></span><br/></li><li><span style="line-height: 1.8;"><a href="blog/17" title=""><font color="#ff6666">紙上城市玉子燒&amp;黑咖啡專賣店</font></a></span><br/></li><li><span style="line-height: 1.8;"><a href="http://www.facebook.com/137cafe?fref=ts" rel="noopener" target="_blank" title="">137 Bookstore 咖啡館</a></span><br/></li><li><span style="line-height: 1.8;">波哥長榮店</span></li><li><span style="line-height: 1.8;"><a href="http://www.facebook.com/pages/KINKS%E8%80%81%E6%88%BF%E5%AD%90WIRE%E7%A0%B4%E5%B1%8B/113663092012040" rel="noopener" target="_blank" title="">KinksPub老房子</a></span><br/></li><li><a href="http://www.facebook.com/pages/%E6%B0%B4%E5%B7%A5%E5%9D%8A%E6%97%A9%E5%8D%88%E9%A4%90/274339069266450" rel="noopener" style="" target="_blank" title="">水工坊早餐咖啡屋</a><br/></li><li><a href="blog/18" title=""><font color="#ff6666">貓<span style="line-height: 0; display: none;">﻿</span>吐司堡專<span style="line-height: 0; display: none;">﻿</span>賣店</font></a></li><li><a href="blog/25" title=""><font color="#ff6666">藍晒<span style="line-height: 0; display: none;">﻿</span><span style="line-height: 0; display: none;">﻿</span>圖<span style="line-height: 0; display: none;">﻿</span></font></a></li><li><font color="#e05c5c"><a href="blog/film" title=""><span style="line-height: 0; display: none;">﻿</span><font color="#e05c5c">茀立姆‧FILM早午餐</font><span style="line-height: 0; display: none;">﻿</span></a><br/></font></li><li><a href="blog/onekada" title=""><font color="#e05c5c">一方日朝食x喫茶</font></a></li><li style=""><span style=""><a href="blog/cape-cafe-2"><font color="#e05c5c">貳號茶食 CAPE CAFE. 2</font></a></span><br/></li></ul></div>
+</td> <td class="wsite-multicol-col" style="width:20%; padding:0 15px;">
+<div><div class="wsite-image wsite-image-border-none" style="padding-top:10px;padding-bottom:10px;margin-left:0;margin-right:0;text-align:center">
+<a>
+<img alt="" loading="lazy" src="uploads/1/6/3/3/16337666/705006021_orig.png" style="width:100%;max-width:57px"/>
+</a>
+<div style="display:block;font-size:90%">下午茶，咖啡，輕食</div>
+</div></div>
+<div class="paragraph" style="text-align:left;"><ul style=""><li><span style="line-height: 1.8;"><a href="http://www.facebook.com/pages/%E9%96%8B%E9%9A%86%E5%AE%AE-%E7%94%98%E5%96%AE%E5%92%96%E5%95%A1/148567851869417?fref=ts" rel="noopener" target="_blank" title="">甘單咖啡館</a></span><br/></li><li><span style="line-height: 1.8;"><a href="http://www.facebook.com/narrowdoor99" rel="noopener" target="_blank" title="">窄門咖啡</a></span><br/></li><li><span style="line-height: 1.8;"><a href="http://www.facebook.com/IORIteahouse?fref=ts" rel="noopener" target="_blank" title="">IORI TEA HOUSE</a></span><br/></li><li><span style="line-height: 1.8;">統一星巴克永康門市</span><br/></li><li><span style="line-height: 1.8;">台南-CHADOR</span><br/></li><li><span style="line-height: 1.8;">冰礦</span><br/></li><li><span style="line-height: 1.8;"><a href="blog/4" title=""><font color="#ff6666">YANA人拿咖啡吧</font></a></span><br/></li><li><span style="line-height: 1.8;"><a href="http://www.facebook.com/pages/Les-Petits-Pots-%E5%B0%8F%E9%8A%85%E9%8D%8B%E5%92%96%E5%95%A1%E9%A4%A8/176367892378152" rel="noopener" target="_blank" title="">Le nudge 一朵雲 咖啡甜點事務所</a></span><br/></li><li><span style="line-height: 1.8;">YUMYUM</span><br/></li><li><span style="line-height: 1.8;"><a href="blog/lavenue-cafe" title=""><font color="#ff6666">L'avenue Cafe 拉芙尼咖啡</font></a></span><br/></li><li><span style="line-height: 1.8;"><a href="blog/22" title=""><font color="#ff6666">蜷尾家甘味處</font></a></span><br/></li><li><span style="line-height: 1.8;"><a href="http://www.facebook.com/pages/%E5%B0%8F%E5%8D%97%E8%95%A8-Le-Petit-Baron/141245735991398?fref=ts" rel="noopener" target="_blank" title="">小南蕨Le Petit Baron</a></span><br/></li><li><a href="blog/10" title=""><font color="#ff6666">小說咖啡聚場</font></a></li><li><a href="blog/isshoni" title=""><font color="#ff6666">Café IsShoNi 一緒二</font></a><br/></li><li><a href="blog/kadoya" title=""><font color="#ff6666">Kadoya喫茶店</font></a></li><li><a href="blog/26" title=""><font color="#ff6666">舒芙里法式烘焙坊</font></a></li><li><a href="blog/elate-cafe" title=""><font color="#ff6666">ELATE CAFE依蕾特</font></a></li><li><a href="blog/de-canele" title=""><font color="#ff6666">露露麗麗</font></a></li><li><a href="blog/daydaycoffee" title=""><font color="#ff6666">日日咖啡</font></a></li><li><a href="blog/fun-tower" title=""><font color="#ff6666">Fun Tower日式可麗餅</font></a></li><li><a href="blog/luchai-cafe" title=""><font color="#e05c5c">鹿柴咖啡</font></a></li><li><a href="blog/zxcafe" title=""><font color="#e05c5c">正興咖啡館</font></a></li><li style=""><font color="#da4444"><span style=""><a href="blog/black-worker" title=""><span class="rangySelectionBoundary" id="selectionBoundary_1427030673809_9484378695487976" style="line-height: 0; display: none;">﻿</span><font color="#da4444">黑工號 嫩仙草</font><span class="rangySelectionBoundary" id="selectionBoundary_1427030673809_13056510617025197" style="line-height: 0; display: none;">﻿</span></a></span><br/></font></li><li style=""><span style=""><a href="blog/cafeichi-321-art"><font color="#da4444">是吉咖啡</font></a></span></li><br/><br/></ul></div>
+</td> <td class="wsite-multicol-col" style="width:20%; padding:0 15px;">
+<div><div class="wsite-image wsite-image-border-none" style="padding-top:10px;padding-bottom:10px;margin-left:0;margin-right:0;text-align:center">
+<a>
+<img alt="" loading="lazy" src="uploads/1/6/3/3/16337666/348709094_orig.png" style="width:100%;max-width:57px"/>
+</a>
+<div style="display:block;font-size:90%">各國料理，漢堡，餐廳</div>
+</div></div>
+<div class="paragraph" style="text-align:left;"><ul style=""><li><span style="line-height: 1.8;">chilli美式餐廳</span></li><li><span style="line-height: 1.8;">Ayers rock cafe</span></li><li><span style="line-height: 1.8;"><a href="http://www.facebook.com/pages/%E5%89%B5%E6%84%8F%E6%96%87%E5%B9%B3506/275086965869937?ref=tn_tinyman" rel="noopener" target="_blank" title="">ROBI in house創意料理餐廳</a></span></li><li><span style="line-height: 1.8;"><a href="blog/burger" title=""><font color="#ff6666">CosbySaloon</font></a></span></li><li><a href="blog/burger" style="" title=""><font color="#ff6666">漢堡跳舞西門店</font></a></li><li>可可貝里美式餐廳<br/></li><li><span style="line-height: 1.8;"><a href="http://www.facebook.com/asahigyudon?fref=ts" rel="noopener" target="_blank" title="">旭屋牛丼專賣</a></span><br/></li><li><span style="line-height: 1.8;"><a href="http://www.facebook.com/MiniStarVillage?fref=ts" rel="noopener" target="_blank" title="">小星星義大利莊園VillaMiniStar</a></span><br/></li><li><a href="http://www.facebook.com/LaMarieshouse?fref=ts" rel="noopener" target="_blank" title="">瑪麗洋房</a></li><li><span style="line-height: 1.8;"><a href="blog/burger" title=""><font color="#ff6666">AJ Burger</font></a></span><br/></li><li><span style="line-height: 1.8;"><a href="blog/burger" title=""><font color="#ff6666">Bogie Burger</font></a></span><br/></li><li><span style="line-height: 1.8;"><a href="http://www.facebook.com/pages/xm%E9%BA%BB%E8%BE%A3%E9%8D%8B/121975524506867?fref=ts" rel="noopener" target="_blank" title="">XM麻辣鍋</a></span><br/></li><li><span style="line-height: 1.8;">原燒優質原味燒肉</span><br/></li><li><span style="line-height: 1.8;">高麗館</span><br/></li><li><span style="line-height: 1.8;">香格里拉台南遠東大飯店-遠東Cafe</span><br/></li><li><span style="line-height: 1.8;"><a href="http://www.facebook.com/pages/%E6%B8%85%E9%96%A3%E6%B0%B4%E6%A8%93/112223545480819?fref=ts" rel="noopener" target="_blank" title="">清閣水樓</a></span></li><li><span style="line-height: 1.8;"><a href="http://www.facebook.com/ricebeanswheat?fref=ts" rel="noopener" target="_blank" title="">米豆麥。Me Do Mind</a></span></li><li><span style="line-height: 1.8;"><a href="blog/burger" title=""><font color="#ff6666">Feed Me美式餐廳</font></a></span><br/></li><li><span style="line-height: 1.8;">JOKER</span><br/></li><li><span style="line-height: 1.8;"><a href="blog/15" title=""><font color="#ff6666">翻滾吧，蛋捲!</font></a></span><br/></li><li><a href="blog/burger" title=""><font color="#ff6666">雙魚2次方美式漢堡</font></a></li><li><span style="line-height: 1.8;"><a href="blog/burger" title=""><font color="#ff6666">漢堡跳舞東安店</font></a></span><br/></li><li><span style="line-height: 1.8;"><a href="blog/ins" title=""><font color="#ff6666">INS飲食坊</font></a><br/></span></li><li><span style="line-height: 1.8;"><a href="http://www.facebook.com/sharkbitestoastcgd?fref=ts" rel="noopener" target="_blank" title="">鯊魚咬土司成功店</a></span><br/></li><li><span style="line-height: 1.8;">陶板屋 台南勝利店</span><br/></li><li><span style="line-height: 1.8;"><a href="http://www.facebook.com/tainanyonlin1?ref=ts&amp;fref=ts" rel="noopener" target="_blank" title="">永林牛肉火鍋</a></span><br/></li><li><span style="line-height: 1.8;"><a href="http://www.facebook.com/pages/%E9%82%A6%E5%96%AC%E8%AB%BE%E7%BE%A9%E5%A4%A7%E5%88%A9%E9%BA%B5%E5%BA%97/173337796042528?fref=ts" rel="noopener" target="_blank" title="">邦喬諾義大利麵</a></span></li><li><span style="line-height: 1.8;"><a href="blog/burger" title=""><font color="#ff6666">Jerrys異國美食餐廳</font></a></span><br/></li><li><a href="blog/3" title=""><font color="#ff6666">鵪鶉晚餐</font></a></li><li><a href="blog/5" title=""><font color="#ff6666">宇味拉麵</font></a></li><li><a href="blog/6" title=""><font color="#ff6666">大俠愛吃漢堡堡</font></a></li><li><a href="blog/7" title=""><font color="#ff6666">麵屋列</font></a></li><li><a href="blog/16" title=""><font color="#ff6666">東京豚骨拉麵</font></a></li><li><a href="blog/20" title=""><font color="#ff6666">這是一間漢堡店</font></a></li><li><a href="blog/23" title=""><font color="#ff6666">米蘭西餐</font></a></li><li><a href="blog/24" title=""><font color="#ff6666">八峰亭日式拉麵</font></a></li><li><a href="blog/28" title=""><font color="#ff6666">小香港茶餐廳</font></a></li><li><font color="#ff6666"><a href="blog/mr-ramen" title=""><font color="#ff6666">Mr. 拉麵</font></a></font></li><li><span style="line-height: 0; display: none;">﻿</span><span style="line-height: 0; display: none;">﻿</span><a href="blog/gogohotpot" title=""><font color="#e05c5c">勾勾鍋鴛鴦火鍋</font></a></li><li style=""><a href="blog/bistro-88" title=""><font color="#e05c5c">bistro88 義法餐酒館</font></a><br/></li><li style=""><font><a href="blog/sanshibafan" title=""><font color="#e05c5c">三十八番</font></a><font color="#e05c5c"> </font></font></li><li style=""><a href="blog/chicken-house" title=""><font color="#e05c5c">炸雞洋行榮譽店</font></a></li><li style=""><a href="blog/migu" title=""><font color="#da4444">米谷手作料理食堂</font></a></li><li style=""><font color="#da4444"><a href="blog/baikohken"><span class="rangySelectionBoundary" id="selectionBoundary_1427030740072_7058754877652973" style="line-height: 0; display: none;">﻿</span><font color="#da4444">梅光軒北海道拉麵</font><span class="rangySelectionBoundary" id="selectionBoundary_1427030740072_8380315762478858" style="line-height: 0; display: none;">﻿</span></a></font></li></ul></div>
+</td> <td class="wsite-multicol-col" style="width:20%; padding:0 15px;">
+<div><div class="wsite-image wsite-image-border-none" style="padding-top:10px;padding-bottom:10px;margin-left:0;margin-right:0;text-align:center">
+<a>
+<img alt="" loading="lazy" src="uploads/1/6/3/3/16337666/372212582_orig.png" style="width:100%;max-width:57px"/>
+</a>
+<div style="display:block;font-size:90%">台南小吃，傳統美食</div>
+</div></div>
+<div class="paragraph" style="text-align:left;"><ul style=""><li><span style="line-height: 1.8;">勝利早點</span></li><li><span style="line-height: 1.8;">阿村第二代牛肉湯</span></li><li><span style="line-height: 1.8;">阿鳳浮水虱目魚羹</span></li><li><span style="line-height: 1.8;"><a href="blog/12" title=""><font color="#ff6666">府城牛肉湯</font></a></span></li><li><span style="line-height: 1.8;">上富小吃</span></li><li><span style="line-height: 1.8;"><a href="blog/14" title=""><font color="#ff6666">一點刈包</font></a></span></li><li><span style="line-height: 1.8;">國榮肉臊飯</span></li><li><span style="line-height: 1.8;">阿明豬心冬粉</span></li><li><span style="line-height: 1.8;">林家白糖粿</span></li><li><span style="line-height: 1.8;">阿川紅燒魚土魠魚羹</span></li><li><span style="line-height: 1.8;"><a href="http://www.facebook.com/pages/%E5%8F%A4%E5%9F%8E%E8%B1%86%E8%8A%B1%E5%BA%84/264975726860876" rel="noopener" target="_blank" title="">古城豆花庄</a></span></li><li><span style="line-height: 1.8;">蔡家豬血攤</span></li><li><span style="line-height: 1.8;">義豐阿川冬瓜茶</span></li><li><span style="line-height: 1.8;">新裕珍餅舖</span></li><li><span style="line-height: 1.8;">六千牛肉湯</span></li><li><span style="line-height: 1.8;"><a href="http://www.facebook.com/memory206" rel="noopener" target="_blank" title="">懷舊小棧</a></span></li><li><span style="line-height: 1.8;"><a href="blog/13" title=""><font color="#ff6666">石精臼點心城</font></a></span></li><li><span style="line-height: 1.8;">石精臼牛肉湯</span></li><li><span style="line-height: 1.8;">金得春捲</span></li><li><span style="line-height: 1.8;">保哥黑輪</span><br/></li><li>上海好味道小籠<span style="line-height: 1.8;">湯包</span></li><li><span style="line-height: 1.8;">嘉義廖火雞肉飯</span></li><li><span style="line-height: 1.8;"><a href="blog/258" title=""><font color="#ff6666">二五巴水餃</font></a></span></li><li><span style="line-height: 1.8;">阿億牛肉城</span></li><li><span style="line-height: 1.8;">洪家店牛肉麵<br/></span></li><li>雙全紅茶</li><li><a href="blog/11" title=""><font color="#ff6666">阿牛牛肉湯</font></a></li><li><a href="blog/19" title=""><font color="#ff6666">小東路無名乾麵</font></a></li><li><a href="blog/-10" title=""><font color="#ff6666">卑南胡同燒烤</font></a></li><li><a href="blog/21" title=""><font color="#e05c5c">許家芋粿</font></a></li><li><a href="blog/noodlejia" title=""><font color="#e05c5c">東城麵家</font></a></li><li><a href="blog/neighborpei"><font color="#e05c5c">芳鄰小館</font></a></li></ul></div>
+</td> <td class="wsite-multicol-col" style="width:20%; padding:0 15px;">
+<div><div class="wsite-image wsite-image-border-none" style="padding-top:10px;padding-bottom:10px;margin-left:0;margin-right:0;text-align:center">
+<a>
+<img alt="" loading="lazy" src="uploads/1/6/3/3/16337666/916667316_orig.png" style="width:100%;max-width:57px"/>
+</a>
+<div style="display:block;font-size:90%">地標，古蹟，風景</div>
+</div></div>
+<div class="paragraph" style="text-align:left;"><ul><li><span style="line-height: 1.8;">成大光復校區門口(光口)</span></li><li><span style="line-height: 1.8;">育樂街</span></li><li><span style="line-height: 1.8;">台南大學</span></li><li><span style="line-height: 1.8;"><a href="http://www.facebook.com/cmmovies?ref=ts&amp;fref=ts" rel="noopener" target="_blank" title="">今日戲院</a></span></li><li><span style="line-height: 1.8;"><a href="http://www.facebook.com/cmmovies?ref=ts&amp;fref=ts" rel="noopener" target="_blank" title="">全美戲院</a><br/></span></li><li><span style="line-height: 1.8;"><a href="http://www.facebook.com/pages/%E5%A4%95%E9%81%8A%E5%87%BA%E5%BC%B5%E6%89%80_%E5%AE%89%E5%B9%B3%E5%88%86%E5%AE%A4%E5%8E%9F%E8%87%BA%E7%81%A3%E7%B8%BD%E7%9D%A3%E5%BA%9C%E5%B0%88%E8%B3%A3%E5%B1%80%E5%8F%B0%E5%8D%97%E6%94%AF%E5%B1%80%E5%AE%89%E5%B9%B3%E5%88%86%E5%AE%A4/178578012179294?fref=ts" rel="noopener" target="_blank" title="">夕遊出張所</a></span></li><li><span style="line-height: 1.8;"><a href="http://www.facebook.com/NMTH100?fref=ts" rel="noopener" target="_blank" title="">國立臺灣歷史博物館</a></span></li><li><span style="line-height: 1.8;">安平古堡</span></li><li><span style="line-height: 1.8;">台南愛國婦人會館</span></li><li><span style="line-height: 1.8;">臺南市海安路藝術街</span></li><li><span style="line-height: 1.8;"><a href="blog/skm" title=""><font color="#ff6666">新光三越台南西門店</font></a></span></li><li><span style="line-height: 1.8;"><a href="http://www.facebook.com/pages/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E6%96%87%E5%AD%B8%E9%A4%A8/138753722860020?fref=ts" rel="noopener" target="_blank" title="">國立台灣文學館</a></span></li><li><span style="line-height: 1.8;">湯德章紀念公園</span></li><li><span style="line-height: 1.8;">成大榕園</span></li><li><span style="line-height: 1.8;">成功大學大成館</span></li><li><span style="line-height: 1.8;">萬昌街、衛民街</span></li><li><span style="line-height: 1.8;">新光三越中山店</span></li><li><span style="line-height: 1.8;">台南火車站</span></li><li><span style="line-height: 1.8;"><a href="http://www.facebook.com/blackfacedspoonbillhall?fref=ts" rel="noopener" target="_blank" title="">黑面琵鷺生態展示館</a></span></li><li><span style="line-height: 1.8;"><a href="http://bvc.swcoast-nsa.gov.tw/" rel="noopener" target="_blank" title="">北門遊客中心</a></span></li><li><span style="line-height: 1.8;">錢來也雜貨店</span></li><li><span style="line-height: 1.8;"><a href="http://www.blackfoot.org.tw/" rel="noopener" target="_blank" title="">台灣烏腳病醫療紀念館</a></span></li><li><span style="line-height: 1.8;">井仔腳瓦盤鹽田</span></li><li><span style="line-height: 1.8;">神農街</span></li><li>台南大遠百威秀影城<br/></li><li>赤崁樓</li><li><span style="line-height: 1.8;"><a href="http://www.facebook.com/pages/%E8%A3%95%E6%96%87%E5%9C%96%E6%9B%B8%E9%A4%A8/399824823406789" rel="noopener" target="_blank" title="">台南市立圖書館裕文分館</a></span><br/></li><li>府中街</li><li><a href="https://www.facebook.com/pages/%E5%8D%97%E7%AB%99%E5%8D%97%E5%8F%B0%E5%8D%97%E7%81%AB%E8%BB%8A%E7%AB%99/121938717836474?ref=ts&amp;fref=ts" rel="noopener" target="_blank" title="">南台南站</a></li><li>孔廟</li><li><a href="blog/8" title=""><font color="#ff6666">胭脂巷</font></a></li><li><a href="blog/21" title=""><font color="#ff6666">看西街教會<span style="line-height: 0; display: none;">﻿</span></font></a></li><li><a href="blog/27" title=""><span style="line-height: 0; display: none;">﻿</span><font><span style="line-height: 0; display: none;">﻿</span><font color="#ff6666">台南文化創意產業園區</font><span style="line-height: 0; display: none;">﻿</span></font></a><br/></li><li><a href="blog/totoro-bus" title=""><font color="#ff6666">安平貓小巴</font></a><a href="blog/totoro-bus" title=""><span style="line-height: 0; display: none;">﻿</span></a></li><li><span style="line-height: 0; display: none;">﻿</span><font color="#da4444"><a href="blog/2014-yuejin" title=""><span class="rangySelectionBoundary" id="selectionBoundary_1427013167686_6676595536991954" style="line-height: 0; display: none;">﻿</span><font><font color="#da4444">鹽水月津港</font></font><span class="rangySelectionBoundary" id="selectionBoundary_1427013167686_6520654712803662" style="line-height: 0; display: none;">﻿</span></a><span style="line-height: 0; display: none;">﻿</span></font></li><li><font color="#da4444"><a href="blog/raininguniverse" title=""><span class="rangySelectionBoundary" id="selectionBoundary_1427030692225_21302874758839607" style="line-height: 0; display: none;">﻿</span><font color="#da4444">台南棒球場插畫牆</font><span class="rangySelectionBoundary" id="selectionBoundary_1427030692225_9583675437606871" style="line-height: 0; display: none;">﻿</span></a></font></li><li><a href="blog/cafeichi-321-art"><font color="#da4444">321巷藝術聚落</font></a></li></ul></div>
+</td> </tr>
+</tbody>
+</table>
+</div></div></div>
+<div><div style="height: 20px; overflow: hidden; width: 50%;"></div>
+<hr class="styled-hr" style="width:50%;"/>
+<div style="height: 20px; overflow: hidden; width: 50%;"></div></div>
+<div><div align="center" class="wcustomhtml" id="394399114383730634" style="width: 100%; overflow-y: hidden;">
+
+</div>
+</div></div><div class="src">原始網址：http://microtravel.weebly.com/map.html<br>取自 Wayback Machine 快照 <a href="https://web.archive.org/web/20260928221124/https://microtravel.weebly.com/map.html">20260928</a></div></article></main>
+</body></html>

@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>地圖。微旅行地圖變藏寶圖了！ - 台南。微旅行</title>
+<style>
+:root{color-scheme:light;--bg:#f4f2ec;--card:#fff;--ink:#333;--muted:#8a877d;--line:#e6e2d6;--accent:#5e9c16;--accent-soft:#eef6e2;--hl:#fffbe8}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.85 -apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC","Microsoft JhengHei",sans-serif}
+a{color:var(--accent)}
+.site{max-width:860px;margin:0 auto;padding:22px 16px 8px;display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap}
+.site .name{font-size:22px;font-weight:700;letter-spacing:.08em;color:var(--ink);text-decoration:none}
+.site nav a{margin-left:14px;font-size:14px;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto 40px;padding:0 16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:28px 32px}
+@media (max-width:600px){.card{padding:20px 16px}}
+h1.title{font-size:26px;line-height:1.45;margin:0 0 6px}
+.meta{color:var(--muted);font-size:14px;margin-bottom:22px}
+.chip{display:inline-block;background:var(--accent-soft);color:var(--accent);border-radius:999px;padding:0 10px;font-size:12.5px;margin-left:6px;line-height:22px}
+.content{overflow-wrap:anywhere}
+.content img{max-width:100%!important;height:auto!important}
+.content iframe{max-width:100%}
+.content iframe.video{width:100%;aspect-ratio:16/9;height:auto}
+.content iframe.map{width:100%;max-width:640px;height:360px;border:1px solid var(--line);border-radius:6px}
+.content .wsite-image{margin:10px 0}
+.content .wsite-image a{display:inline-block}
+.content .paragraph{margin:12px 0}
+.content .wsite-multicol-table{width:100%;border-collapse:collapse;table-layout:fixed}
+.content .wsite-multicol-col{vertical-align:top;padding:0 6px}
+@media (max-width:600px){.content .wsite-multicol-table,.content .wsite-multicol-tbody,.content .wsite-multicol-tr,.content .wsite-multicol-col{display:block;width:100%!important;padding:0}}
+.content hr.styled-hr{border:0;border-top:1px solid var(--line);margin:18px 0}
+.content table{max-width:100%}
+.content .gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:14px;margin:16px 0;clear:both}
+.content .gallery figure{margin:0}
+.content .gallery img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:6px;display:block}
+.content .gallery figcaption{font-size:13px;line-height:1.55;color:var(--muted);margin-top:6px}
+.content font[size="3"]{font-size:16px}
+.content font[size="4"]{font-size:19px}
+.content font[size="2"]{font-size:14px}
+.content font[color]{}
+section.comments{margin-top:28px}
+section.comments h2{font-size:19px;margin:0 0 4px}
+.cnote{color:var(--muted);font-size:13.5px;margin:0 0 14px}
+.cmt{border-top:1px solid var(--line);padding:12px 0}
+.cmt.reply{margin-left:28px}
+.cmt.owner{background:var(--hl);border-radius:6px;padding:12px}
+.cmt .who{font-weight:700}
+.cmt .when{color:var(--muted);font-size:13px;margin-left:8px}
+.cmt .body{overflow-wrap:anywhere}
+.cmt .body p{margin:6px 0}
+.oldver{margin-top:26px;border:1px dashed var(--line);border-radius:8px;padding:10px 16px;background:var(--bg)}
+.oldver summary{cursor:pointer;color:var(--muted);font-size:14.5px}
+.oldver[open] summary{margin-bottom:8px}
+.pn{display:flex;justify-content:space-between;gap:12px;margin-top:22px;font-size:14.5px}
+.pn a{text-decoration:none;max-width:48%}
+.src{margin-top:26px;color:var(--muted);font-size:12.5px;line-height:1.7;border-top:1px dashed var(--line);padding-top:12px}
+.src a{color:var(--muted)}
+.idx-intro{display:flex;gap:22px;align-items:flex-start;flex-wrap:wrap}
+.idx-intro .about{flex:1 1 320px}
+.idx-intro .avatar{width:180px;height:180px;object-fit:cover;border-radius:10px;flex:none}
+.banner{width:100%;aspect-ratio:940/400;max-height:300px;object-fit:cover;border-radius:10px;margin:0 0 16px;display:block}
+.banners{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}.banners img{height:60px;width:auto;border-radius:4px}
+.stats{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0 0}
+.stat{background:var(--accent-soft);border-radius:8px;padding:8px 14px;font-size:13px;color:var(--muted)}
+.stat b{display:block;font-size:20px;color:var(--ink)}
+.filters{margin:22px 0 6px;display:flex;flex-wrap:wrap;gap:8px}
+.filters button{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:4px 14px;font-size:14px;cursor:pointer}
+.filters button.on{background:var(--accent);border-color:var(--accent);color:#fff}
+h2.year{font-size:18px;margin:26px 0 10px;color:var(--muted)}
+.list{display:grid;gap:12px}
+.item{display:flex;gap:14px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px;text-decoration:none;color:var(--ink)}
+.item:hover{border-color:var(--accent)}
+.item img{width:120px;height:90px;object-fit:cover;border-radius:6px;flex:none;background:var(--line)}
+.item .t{font-weight:700;line-height:1.5}
+.item .d{color:var(--muted);font-size:13px}
+.item .x{color:var(--muted);font-size:13.5px;line-height:1.6;margin-top:4px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+@media (max-width:520px){.item img{width:84px;height:84px}}
+table.rep{width:100%;border-collapse:collapse;font-size:13.5px}
+table.rep th,table.rep td{border-bottom:1px solid var(--line);padding:6px 6px;text-align:left;vertical-align:top}
+.ok{color:var(--accent)} .warn{color:#c07a00}
+</style></head>
+<body>
+<header class="site"><a class="name" href="../">台南。微旅行</a><nav><a href="../">全部文章</a><a href="../map.html">地圖</a><a href="../photo.html">相簿</a><a href="../blog/1">關於</a><a href="../about-this-archive.html">關於這個備份</a></nav></header>
+<main class="wrap"><article class="card"><h1 class="title">地圖。微旅行地圖變藏寶圖了！</h1><div class="meta">2013 年 4 月 1 日</div><div class="content">
+<div> <div align="left" class="wcustomhtml" id="638085568265103254" style="width: 100%; overflow-y: hidden;"> <iframe class="map" frameborder="0" height="500" loading="lazy" marginheight="0" marginwidth="0" scrolling="no" src="https://www.google.com/maps/d/embed?mid=1lDE3s-pJuqKrnlSbE_jksSvSA5c&amp;ll=23.000116,120.201931&amp;z=13" width="700"></iframe><br/> <small>在較大的地圖上查看<a href="https://www.google.com/maps/d/viewer?mid=1lDE3s-pJuqKrnlSbE_jksSvSA5c&amp;ll=23.000116,120.201931&amp;z=13" rel="noopener" style="color:#72bc11;text-align:left" target="_blank">台南。微旅行</a></small> </div> </div> <div class="paragraph" style="text-align:left;"> <font size="3">今天4/1是愚人節，Google Map居然推出了</font><font color="#FF6666" size="4">藏寶圖</font><font size="3">！</font> </div> <div>  </div> <div> <div class="wsite-image wsite-image-border-none" style="padding-top:10px;padding-bottom:10px;margin-left:0;margin-right:0;text-align:left"> <a><img alt="" loading="lazy" src="../uploads/1/6/3/3/16337666/8265499_orig.png" style="width:100%;max-width:360px"/></a> <div style="display:block;font-size:90%"></div> </div> </div> <div class="paragraph" style="text-align:left;"> <font size="3">說明實在是很逗趣，還要小心展開、不要撕毀地圖XD<br/> 按下<font color="#FF6666">立即體驗</font>，就可以看到地圖變成復古風的尋寶地圖囉！</font> </div> <div> <div class="wsite-image wsite-image-border-none" style="padding-top:10px;padding-bottom:10px;margin-left:0;margin-right:0;text-align:center"> <a><img alt="" loading="lazy" src="../uploads/1/6/3/3/16337666/1370209_orig.png" style="width:100%;max-width:1055px"/></a> <div style="display:block;font-size:90%"></div> </div> </div> <div> <div class="wsite-image wsite-image-border-none" style="padding-top:10px;padding-bottom:10px;margin-left:0;margin-right:0;text-align:left"> <a><img alt="" loading="lazy" src="../uploads/1/6/3/3/16337666/7439036_orig.png" style="width:100%;max-width:552px"/></a> <div style="display:block;font-size:90%"></div> </div> </div> <div class="paragraph" style="text-align:left;"> <font size="3">好像歷史課本裡看到外國人畫的<font color="#FF6666">福爾摩莎地圖</font>啊！</font><br/> （圖片來源：<a href="http://unlimitedtainan.blogspot.tw/2010/05/1559-1696.html" rel="noopener" target="_blank" title="">無限台南</a>） </div> <div> <div class="wsite-image wsite-image-border-none" style="padding-top:10px;padding-bottom:10px;margin-left:0;margin-right:0;text-align:left"> <a><img alt="" loading="lazy" src="../uploads/1/6/3/3/16337666/9627313_orig.jpg" style="width:100%;max-width:500px"/></a> <div style="display:block;font-size:90%"></div> </div> </div> <div> <div class="wsite-image wsite-image-border-none" style="padding-top:10px;padding-bottom:10px;margin-left:0;margin-right:0;text-align:left"> <a><img alt="" loading="lazy" src="../uploads/1/6/3/3/16337666/318954_orig.jpg" style="width:100%;max-width:500px"/></a> <div style="display:block;font-size:90%"></div> </div> </div> <div class="paragraph" style="text-align:left;"> <font size="4">更多尋寶小驚喜，可以參照<a href="http://www.applealmond.com/5/post/2013/03/41google.html" rel="noopener" target="_blank" title="">蘋果仁的教學(點我)</a>！</font><br/> <br/> </div> <div> <div align="left" class="wcustomhtml" id="686031110347885916" style="width: 100%; overflow-y: hidden;">    </div> </div>
+</div><nav class="pn"><a href="../blog/2">← [9/7更新]各版本的台南地圖</a><a href="../blog/10" style="text-align:right">食記。小說咖啡聚場 - 鬧區中的寧靜咖啡館 @ 台南 →</a></nav><div class="src">原始網址：http://microtravel.weebly.com/blog/9<br>本頁內文取自 Wayback Machine 快照 <a href="https://web.archive.org/web/20260928234758/https://microtravel.weebly.com/blog/9">2026-09-28</a>（共比對 2 個不同版本）；圖片 5/5 張已保存。<br>所有存檔快照：<a href="https://web.archive.org/web/20130512080316/http://microtravel.weebly.com/1/post/2013/04/9.html">2013-05-12</a>、<a href="https://web.archive.org/web/20260928234758/https://microtravel.weebly.com/blog/9">2026-09-28</a></div></article></main>
+</body></html>
